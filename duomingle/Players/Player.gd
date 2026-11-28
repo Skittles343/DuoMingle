@@ -24,6 +24,8 @@ var currentEnumState: enumStateMachine
 var direction
 var isJumping: bool
 var isDead: bool
+var haveGravity: bool = true
+var canMove: bool = true
 @export var speed: float
 @onready var currentStateLabel: Label = $"Current Enum State"
 
@@ -59,17 +61,19 @@ func _process(delta: float) -> void:
 	handleAnimation()
 
 func handleGravity(delta: float):
-	if not is_on_floor():
-		velocity.y += gravity 
+	if haveGravity:
+		if not is_on_floor():
+			velocity.y += gravity 
 
 func handleDirection(delta: float):
-	if playerId == 1 or playerId == 2:
-		var inputDirection = Input.get_axis("Move_Left " + str(playerId), "Move_Right " + str(playerId) )
-		direction = Vector2(inputDirection, 0)
-		if direction.x != 0 and isJumping == false and isDead == false:
-			currentEnumState = enumStateMachine.Moving
-		elif direction.x == 0 and isJumping == false and isDead == false:
-			currentEnumState = enumStateMachine.Idle
+	if canMove:
+		if playerId == 1 or playerId == 2:
+			var inputDirection = Input.get_axis("Move_Left " + str(playerId), "Move_Right " + str(playerId) )
+			direction = Vector2(inputDirection, 0)
+			if direction.x != 0 and isJumping == false and isDead == false:
+				currentEnumState = enumStateMachine.Moving
+			elif direction.x == 0 and isJumping == false and isDead == false:
+				currentEnumState = enumStateMachine.Idle
 
 func handleJump():
 	if playerId == 1 or playerId == 2:

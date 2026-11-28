@@ -1,5 +1,8 @@
 extends Node
 
+@onready var marker: Marker2D = $Marker2D
+@export var defaultPosit: Vector2
+
 var filePath: String = "res://Important Systems/Resources/LevelData/"
 var checkableScenes: Dictionary = {}
 var playerPos: Vector2
@@ -17,18 +20,20 @@ func addPlayerChild(playerToAdd: String, id: int):
 		add_child(instantiatedPlayerScene)
 
 func removePlayerChild(playerToRemove: String, id :int):
-	for player in get_children():
-		if player.playerName == playerToRemove and player.playerId == id:
-			player.queue_free()
-			return
+	for players in get_children():
+		if players is Player:
+			if players.playerName == playerToRemove and players.playerId == id:
+				players.queue_free()
+				return
 
 func getPlayername(id: int):
 	if id > 2 or id <= 0:
 		push_error(" Why in the word is the inputed id '%s' ?" % id)
-	for player in get_children():
-		if player.playerId == id:
-			return player.playerName
-			continue
+	for players in get_children():
+			if players is Player:
+				if players.playerId == id:
+					return players.playerName
+					continue
 
 func getThingsReady():
 	var scene = Gamemanager.sceneHolder.get_child(0).name
@@ -36,7 +41,10 @@ func getThingsReady():
 		var dict = SaveManager.loadLevelData(scene)
 		SignalManager.checkPointNumPos.emit(dict["CheckpointId"])
 		return
+	elif checkableScenes.has(scene):
+		SignalManager.checkPointNumPos.emit(0)
 	else:
+		#await disablePlayerGravityMovement(true)
 		Transitionalmanager.playSceneOpeningTransition()
 
 func appendScene(Name: String, dictName: String, uid: String):
@@ -62,8 +70,21 @@ func appendScene(Name: String, dictName: String, uid: String):
 
 func hasCheckPos(pos: Vector2):
 	for child in get_children():
-		child.global_position = pos
+		if child is Player:
+			child.global_position = pos
+	#await disablePlayerGravityMovement(true)
 	Transitionalmanager.playSceneOpeningTransition()
+
+#func disablePlayerGravityMovement(should: bool):
+	#for child : Player in get_children():
+		#child.canMove = should
+		#child.gravity = should
+
+func defaultPos():
+	for child in get_children():
+		if child is Player:
+			child.global_position = defaultPosit
+
 
 #func 
 

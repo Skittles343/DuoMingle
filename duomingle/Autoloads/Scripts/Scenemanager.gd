@@ -43,7 +43,8 @@ func changeScene( nextScene: String, dictNeeded: String = "level", transitionTyp
 	incomingScenePath = dict[nextScene]
 	
 	Transitionalmanager.playSceneClosingTransition(transitionType)
-	switchSceneTo(dict[nextScene])
+	Gamemanager.playerHelper.defaultPos()
+	#switchSceneTo(dict[nextScene])
 
 func startInitialScene(sceneName: String, dictNeeded: String = "level"):
 	#Making sure that I can change it to more than just levels without having to write a lot when calling the function
@@ -52,10 +53,11 @@ func startInitialScene(sceneName: String, dictNeeded: String = "level"):
 		push_error("Sorry but '%s' isn't in this dict. Fix it!" % sceneName)
 		return
 		
-	#switchSceneTo(incomingScenePath)
+	switchSceneTo(incomingScenePath)
 	incomingScenePath = ""
 
 func timeToChangeScene():
+	#Gamemanager.playerHelper.disablePlayerGravityMovement(false)
 	if incomingScenePath == "" :
 		push_error("Yo you def did something wrong. Just telling you bro")
 		return

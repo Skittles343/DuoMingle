@@ -2,8 +2,10 @@ class_name CheckPointHelper
 extends Node2D
 
 @export var checkPointHolder: Node2D
+@export var movingCamera: Camera2D
 @export var checkPointMarker: Node2D
 @export var checkPoints: PackedScene
+@export var checkPointOffset:  Vector2
 var checkPointId: int = 0
 
 func _ready() -> void:
@@ -32,13 +34,13 @@ func resetChecked(id: int):
 			continue
 		else:
 			check.resetCheck()
-	Scenemanager.changeScene("Level1")
+	#Scenemanager.changeScene("Level1")
 
 func getCheckPointPos(checkId: int ):
-	
+	await get_tree().create_timer(2.5).timeout
 	for check : CheckPoint in checkPointHolder.get_children():
 		if check.checkId == checkId:
-			Gamemanager.playerHelper.hasCheckPos(check.global_position)
+			Gamemanager.playerHelper.hasCheckPos(check.global_position + checkPointOffset)
 			resetChecked(check.checkId)
 
 

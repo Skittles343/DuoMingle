@@ -8,6 +8,7 @@ script = ExtResource("1_0b15v")
 checkPointHolder = NodePath("CheckPoint  Holder")
 checkPointMarker = NodePath("CheckPoint Marker")
 checkPoints = ExtResource("2_xhfth")
+checkPointOffset = Vector2(150, 0)
 
 [node name="CheckPoint  Holder" type="Node2D" parent="." unique_id=1984967376]
 
