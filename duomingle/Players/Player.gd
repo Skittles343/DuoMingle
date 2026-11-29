@@ -2,10 +2,8 @@ class_name Player
 extends CharacterBody2D
 
 #Later -- i need to make the player controller more floaty and better instead of strict and rigid
-#Todo -- I need to work on the big scene transitional and the camera autoload
 #Todo -- I need to actually make the Gamemanager autoload script
 #Bug -- I need to fix the multi jumping as their can only be one jump
-#Bug -- I need to fix how zoomed out the camera is
 
 #region variables
 

@@ -4,7 +4,6 @@ extends Area2D
 signal Checked(numId: int)
 
 
-#Todo - Once I make the player manager and the savemanager, I need to be able to save the current checked one
 #Later - Once I make the art for this, I need to change it as it looks pretty ugly
 @export var checkId: int
 var currentlyChecked: bool

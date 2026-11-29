@@ -1,3 +1,4 @@
+@icon("uid://bfqtrkh5hrfye")
 extends Node2D
 @onready var checkPointHelper: CheckPointHelper = $CheckPointHelper
 

@@ -1,5 +1,5 @@
 extends Node
-#Next -- I need to make sure that I add Transitional Manager and make it functional.
+
 #Later -- I may or may not deicded to keep the 3 latest nodes in the game to a array so yeah.
 
 
@@ -73,7 +73,7 @@ func switchSceneTo(scenePath: String, addTransition: bool = true):
 		return
 	
 	var newScene := packedScene.instantiate()
-	#Bug -- For some reaon there are two change scene funcs. Whenever I try to cancel one out, something for the player mnager doesn't work.
+	
 	if Gamemanager.currentScene:
 		Gamemanager.currentScene.queue_free()
 		#Print -- Here
