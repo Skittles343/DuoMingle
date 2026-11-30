@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://jxpn7todhclq" path="res://Important Systems/Helpers/Scripts/PlayerHelper.gd" id="1_0h83n"]
 [ext_resource type="PackedScene" uid="uid://c81x2esc5p8ms" path="res://Players/Player Scenes/Baldie.tscn" id="1_ys8s1"]
 [ext_resource type="Texture2D" uid="uid://bnj2lchqsoyd8" path="res://icon.svg" id="3_nw8ud"]
+[ext_resource type="PackedScene" uid="uid://dc3otgdugmsrd" path="res://Players/Player Scenes/Hatio.tscn" id="4_cbuv0"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_cbuv0"]
 texture = ExtResource("3_nw8ud")
@@ -154,7 +155,5 @@ position = Vector2(-1503, -480)
 [node name="Baldie" parent="." unique_id=659177573 instance=ExtResource("1_ys8s1")]
 position = Vector2(-1567, -463)
 
-[node name="Baldie2" parent="." unique_id=1174723891 instance=ExtResource("1_ys8s1")]
-position = Vector2(-1601, -462)
-playerName = "Bldie"
-playerId = 2
+[node name="Hatio" parent="." unique_id=1047494097 instance=ExtResource("4_cbuv0")]
+playerName = "Hatio"

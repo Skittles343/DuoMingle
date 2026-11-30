@@ -1,0 +1,213 @@
+[gd_scene format=3 uid="uid://dc3otgdugmsrd"]
+
+[ext_resource type="Texture2D" uid="uid://b3pet4pjseahe" path="res://Assets/Art/Players/Hatio(DoumingleTest).png" id="1_l5tmc"]
+[ext_resource type="Script" uid="uid://bpl15e04xnrku" path="res://Players/Player.gd" id="1_w53mt"]
+[ext_resource type="PackedScene" uid="uid://bjghhed1lqy1x" path="res://Important Systems/Hurtbox/Scene/Hurtbox.tscn" id="3_ulpif"]
+
+[sub_resource type="Animation" id="Animation_2ews1"]
+resource_name = "Death"
+step = 0.2
+
+[sub_resource type="Animation" id="Animation_l5tmc"]
+resource_name = "Idle"
+length = 0.6
+step = 0.2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.2, 0.4, 0.6),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": [0, 1, 2, 3]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("CollisionShape2D:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 3)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("CollisionShape2D:shape:size")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(8, 18)]
+}
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_l5tmc"]
+size = Vector2(8, 18)
+
+[sub_resource type="Animation" id="Animation_fq0lv"]
+resource_name = "Jump"
+length = 0.6
+step = 0.2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.2, 0.4, 0.6),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": [12, 13, 14, 15]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("CollisionShape2D:shape")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [SubResource("RectangleShape2D_l5tmc")]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("CollisionShape2D:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.6),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(0, 2), Vector2(0, 3)]
+}
+
+[sub_resource type="Animation" id="Animation_w53mt"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("CollisionShape2D:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 3)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("CollisionShape2D:shape:size")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(8, 18)]
+}
+
+[sub_resource type="Animation" id="Animation_ulpif"]
+resource_name = "Run"
+length = 0.6
+step = 0.2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.2, 0.4, 0.6),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": [6, 7, 8, 9]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("CollisionShape2D:shape:size")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(8, 18)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("CollisionShape2D:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 3)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_w53mt"]
+_data = {
+&"Death": SubResource("Animation_2ews1"),
+&"Idle": SubResource("Animation_l5tmc"),
+&"Jump": SubResource("Animation_fq0lv"),
+&"RESET": SubResource("Animation_w53mt"),
+&"Run": SubResource("Animation_ulpif")
+}
+
+[node name="Hatio" type="CharacterBody2D" unique_id=1047494097 node_paths=PackedStringArray("animPlayer", "hurtBox")]
+collision_layer = 4
+script = ExtResource("1_w53mt")
+playerName = "Hatio"
+playerId = 2
+jumpingForce = -500.0
+speed = 750.0
+animPlayer = NodePath("AnimationPlayer")
+hurtBox = NodePath("HurtBox")
+
+[node name="Sprite" type="Sprite2D" parent="." unique_id=1115956526]
+texture = ExtResource("1_l5tmc")
+hframes = 3
+vframes = 7
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1286636422]
+libraries/ = SubResource("AnimationLibrary_w53mt")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=244992168]
+position = Vector2(0, 3)
+shape = SubResource("RectangleShape2D_l5tmc")
+
+[node name="Current Enum State" type="Label" parent="." unique_id=1178368783]
+offset_left = -18.0
+offset_top = -34.0
+offset_right = 18.0
+offset_bottom = -18.0
+
+[node name="HurtBox" parent="." unique_id=1250860523 instance=ExtResource("3_ulpif")]
