@@ -162,7 +162,7 @@ position = Vector2(153, 209)
 position = Vector2(322, 209)
 
 [node name="Mark3" type="Marker2D" parent="CheckPointHelper/CheckPoint Marker" parent_id_path=PackedInt32Array(532586656, 741683844) index="2" unique_id=218273187]
-position = Vector2(499, 197)
+position = Vector2(499, 209)
 
 [node name="Mark4" type="Marker2D" parent="CheckPointHelper/CheckPoint Marker" parent_id_path=PackedInt32Array(532586656, 741683844) index="3" unique_id=1991589867]
 position = Vector2(795, 89)
@@ -171,25 +171,28 @@ position = Vector2(795, 89)
 position = Vector2(795, 89)
 
 [node name="Mark6" type="Marker2D" parent="CheckPointHelper/CheckPoint Marker" parent_id_path=PackedInt32Array(532586656, 741683844) index="5" unique_id=31919446]
-position = Vector2(795, 89)
+position = Vector2(966, 131)
 
 [node name="Mark7" type="Marker2D" parent="CheckPointHelper/CheckPoint Marker" parent_id_path=PackedInt32Array(532586656, 741683844) index="6" unique_id=970261766]
-position = Vector2(795, 89)
+position = Vector2(1235, 70)
 
 [node name="Mark8" type="Marker2D" parent="CheckPointHelper/CheckPoint Marker" parent_id_path=PackedInt32Array(532586656, 741683844) index="7" unique_id=731758971]
-position = Vector2(795, 89)
+position = Vector2(-33, 92)
+
+[node name="Mark9" type="Marker2D" parent="CheckPointHelper/CheckPoint Marker" parent_id_path=PackedInt32Array(532586656, 741683844) index="8" unique_id=1667730116]
+position = Vector2(1408, 61)
 
 [node name="Sceneer" parent="CheckPointHelper" index="2" unique_id=1069337489 node_paths=PackedStringArray("itemHolder")]
 itemHolder = NodePath("../CheckPoint Marker")
 stillMoving = false
 
 [connection signal="body_entered" from="CheckPointHelper/Sceneer/Checkpoint" to="CheckPointHelper/Sceneer/Checkpoint" method="playerBody"]
-[connection signal="body_entered" from="CheckPointHelper/Sceneer/@Area2D@43510" to="CheckPointHelper/Sceneer/@Area2D@43510" method="playerBody"]
-[connection signal="body_entered" from="CheckPointHelper/Sceneer/@Area2D@43511" to="CheckPointHelper/Sceneer/@Area2D@43511" method="playerBody"]
-[connection signal="body_entered" from="CheckPointHelper/Sceneer/@Area2D@43512" to="CheckPointHelper/Sceneer/@Area2D@43512" method="playerBody"]
-[connection signal="body_entered" from="CheckPointHelper/Sceneer/@Area2D@43513" to="CheckPointHelper/Sceneer/@Area2D@43513" method="playerBody"]
-[connection signal="body_entered" from="CheckPointHelper/Sceneer/@Area2D@43514" to="CheckPointHelper/Sceneer/@Area2D@43514" method="playerBody"]
-[connection signal="body_entered" from="CheckPointHelper/Sceneer/@Area2D@43515" to="CheckPointHelper/Sceneer/@Area2D@43515" method="playerBody"]
-[connection signal="body_entered" from="CheckPointHelper/Sceneer/@Area2D@43516" to="CheckPointHelper/Sceneer/@Area2D@43516" method="playerBody"]
+[connection signal="body_entered" from="CheckPointHelper/Sceneer/@Area2D@30423" to="CheckPointHelper/Sceneer/@Area2D@30423" method="playerBody"]
+[connection signal="body_entered" from="CheckPointHelper/Sceneer/@Area2D@30424" to="CheckPointHelper/Sceneer/@Area2D@30424" method="playerBody"]
+[connection signal="body_entered" from="CheckPointHelper/Sceneer/@Area2D@30425" to="CheckPointHelper/Sceneer/@Area2D@30425" method="playerBody"]
+[connection signal="body_entered" from="CheckPointHelper/Sceneer/@Area2D@30426" to="CheckPointHelper/Sceneer/@Area2D@30426" method="playerBody"]
+[connection signal="body_entered" from="CheckPointHelper/Sceneer/@Area2D@30427" to="CheckPointHelper/Sceneer/@Area2D@30427" method="playerBody"]
+[connection signal="body_entered" from="CheckPointHelper/Sceneer/@Area2D@30428" to="CheckPointHelper/Sceneer/@Area2D@30428" method="playerBody"]
+[connection signal="body_entered" from="CheckPointHelper/Sceneer/@Area2D@30429" to="CheckPointHelper/Sceneer/@Area2D@30429" method="playerBody"]
 
 [editable path="CheckPointHelper"]

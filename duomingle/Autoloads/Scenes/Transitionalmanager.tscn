@@ -9,7 +9,7 @@ step = 0.3
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
-tracks/0/path = NodePath("ColorRect1:position")
+tracks/0/path = NodePath("TransLayer/ColorRect1:position")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
@@ -21,7 +21,7 @@ tracks/0/keys = {
 tracks/1/type = "value"
 tracks/1/imported = false
 tracks/1/enabled = true
-tracks/1/path = NodePath("ColorRect2:position")
+tracks/1/path = NodePath("TransLayer/ColorRect2:position")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/keys = {
@@ -51,7 +51,7 @@ length = 0.6
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
-tracks/0/path = NodePath("ColorRect1:position")
+tracks/0/path = NodePath("TransLayer/ColorRect1:position")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
@@ -63,7 +63,7 @@ tracks/0/keys = {
 tracks/1/type = "value"
 tracks/1/imported = false
 tracks/1/enabled = true
-tracks/1/path = NodePath("ColorRect2:position")
+tracks/1/path = NodePath("TransLayer/ColorRect2:position")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/keys = {
@@ -78,7 +78,7 @@ length = 0.001
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
-tracks/0/path = NodePath("ColorRect2:position")
+tracks/0/path = NodePath("TransLayer/ColorRect2:position")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
@@ -90,7 +90,7 @@ tracks/0/keys = {
 tracks/1/type = "value"
 tracks/1/imported = false
 tracks/1/enabled = true
-tracks/1/path = NodePath("ColorRect1:position")
+tracks/1/path = NodePath("TransLayer/ColorRect1:position")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/keys = {
@@ -114,7 +114,9 @@ animPlayer = NodePath("animPlayer")
 [node name="animPlayer" type="AnimationPlayer" parent="." unique_id=1761733054]
 libraries/ = SubResource("AnimationLibrary_cx6hs")
 
-[node name="ColorRect1" type="ColorRect" parent="." unique_id=1811268934]
+[node name="TransLayer" type="CanvasLayer" parent="." unique_id=1861425872]
+
+[node name="ColorRect1" type="ColorRect" parent="TransLayer" unique_id=1811268934]
 z_index = 10
 custom_minimum_size = Vector2(640, 360)
 anchors_preset = 15
@@ -122,7 +124,6 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 offset_left = -1580.0
 offset_right = -1580.0
-offset_bottom = 9640.0
 grow_horizontal = 2
 grow_vertical = 2
 size_flags_horizontal = 4
@@ -130,15 +131,14 @@ size_flags_vertical = 4
 color = Color(0.87058824, 0.6392157, 0.54509807, 1)
 metadata/_edit_use_anchors_ = true
 
-[node name="ColorRect2" type="ColorRect" parent="." unique_id=1584837026]
+[node name="ColorRect2" type="ColorRect" parent="TransLayer" unique_id=1584837026]
 z_index = 10
 custom_minimum_size = Vector2(640, 360)
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 offset_left = 1580.0
-offset_right = 1580.0
-offset_bottom = 9640.0
+offset_right = 1580.0005
 grow_horizontal = 2
 grow_vertical = 2
 size_flags_horizontal = 4

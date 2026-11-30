@@ -30,6 +30,8 @@ func resetChecked(id: int):
 		if check.currentlyChecked == false and check.halfChecked == false:
 			continue
 		elif check.currentlyChecked == true and check.checkId == id:
+			movingCamera.position_smoothing_enabled = true
+			movingCamera.global_position = check.global_position
 			checkPointId = id
 			continue
 		else:
@@ -40,6 +42,8 @@ func getCheckPointPos(checkId: int ):
 	await get_tree().create_timer(2.5).timeout
 	for check : CheckPoint in checkPointHolder.get_children():
 		if check.checkId == checkId:
+			movingCamera.position_smoothing_enabled = true
+			movingCamera.global_position = check.global_position
 			Gamemanager.playerHelper.hasCheckPos(check.global_position + checkPointOffset)
 			resetChecked(check.checkId)
 
