@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://cl8t6y4e77phx"]
+
+[ext_resource type="Texture2D" uid="uid://bnj2lchqsoyd8" path="res://icon.svg" id="1_mqky1"]
+[ext_resource type="Script" uid="uid://cei1gfeetyucy" path="res://Important Systems/Liquids/Scripts/Liquid_Water.gd" id="1_yl6qk"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mqky1"]
+size = Vector2(22, 5)
+
+[node name="Water" type="Area2D" unique_id=972163667]
+collision_layer = 0
+collision_mask = 64
+script = ExtResource("1_yl6qk")
+liquidName = "Water"
+idName = 3
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=165151968]
+scale = Vector2(0.1171875, 0.046875)
+texture = ExtResource("1_mqky1")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=241164358]
+position = Vector2(1, 0)
+shape = SubResource("RectangleShape2D_mqky1")

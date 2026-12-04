@@ -26,6 +26,7 @@ Scenemanager="*uid://uvjuwae4spp2"
 SignalManager="*uid://c1ggbr6hmj8h0"
 Transitionalmanager="*uid://cprhxvwgr0o4b"
 SaveManager="*uid://btbhb44royga3"
+SoundManager="*uid://bj4uij5r7uy52"
 
 [display]
 

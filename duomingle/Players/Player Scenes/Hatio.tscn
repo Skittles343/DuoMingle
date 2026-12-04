@@ -183,7 +183,7 @@ _data = {
 }
 
 [node name="Hatio" type="CharacterBody2D" unique_id=1047494097 node_paths=PackedStringArray("animPlayer", "hurtBox")]
-collision_layer = 4
+collision_layer = 68
 script = ExtResource("1_w53mt")
 playerName = "Hatio"
 playerId = 2

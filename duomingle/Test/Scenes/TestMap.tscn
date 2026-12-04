@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://bdsucmebkac37" path="res://Test/Scripts/TestMap.gd" id="1_j2hew"]
 [ext_resource type="Texture2D" uid="uid://bnj2lchqsoyd8" path="res://icon.svg" id="1_kcgql"]
+[ext_resource type="PackedScene" uid="uid://cl8t6y4e77phx" path="res://Important Systems/Liquids/Scene/Water.tscn" id="4_5f2c4"]
 [ext_resource type="PackedScene" uid="uid://d1upn04l3ac1" path="res://Important Systems/Helpers/Scenes/CheckPointHelper.tscn" id="4_j2hew"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_cxajf"]
@@ -184,15 +185,8 @@ position = Vector2(1408, 61)
 
 [node name="Sceneer" parent="CheckPointHelper" index="2" unique_id=1069337489 node_paths=PackedStringArray("itemHolder")]
 itemHolder = NodePath("../CheckPoint Marker")
-stillMoving = false
 
-[connection signal="body_entered" from="CheckPointHelper/Sceneer/Checkpoint" to="CheckPointHelper/Sceneer/Checkpoint" method="playerBody"]
-[connection signal="body_entered" from="CheckPointHelper/Sceneer/@Area2D@30423" to="CheckPointHelper/Sceneer/@Area2D@30423" method="playerBody"]
-[connection signal="body_entered" from="CheckPointHelper/Sceneer/@Area2D@30424" to="CheckPointHelper/Sceneer/@Area2D@30424" method="playerBody"]
-[connection signal="body_entered" from="CheckPointHelper/Sceneer/@Area2D@30425" to="CheckPointHelper/Sceneer/@Area2D@30425" method="playerBody"]
-[connection signal="body_entered" from="CheckPointHelper/Sceneer/@Area2D@30426" to="CheckPointHelper/Sceneer/@Area2D@30426" method="playerBody"]
-[connection signal="body_entered" from="CheckPointHelper/Sceneer/@Area2D@30427" to="CheckPointHelper/Sceneer/@Area2D@30427" method="playerBody"]
-[connection signal="body_entered" from="CheckPointHelper/Sceneer/@Area2D@30428" to="CheckPointHelper/Sceneer/@Area2D@30428" method="playerBody"]
-[connection signal="body_entered" from="CheckPointHelper/Sceneer/@Area2D@30429" to="CheckPointHelper/Sceneer/@Area2D@30429" method="playerBody"]
+[node name="Water" parent="." unique_id=972163667 instance=ExtResource("4_5f2c4")]
+position = Vector2(398, 200)
 
 [editable path="CheckPointHelper"]

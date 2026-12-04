@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://bj4uij5r7uy52"]
+
+[ext_resource type="Script" uid="uid://bu2tm2o8d8lh3" path="res://Autoloads/Scripts/SoundManager.gd" id="1_cgrln"]
+
+[node name="SoundManager" type="Node2D" unique_id=911599053 node_paths=PackedStringArray("sfxContainer", "musicContainer")]
+script = ExtResource("1_cgrln")
+sfxContainer = NodePath("Sfx Container")
+musicContainer = NodePath("Music Container")
+
+[node name="Sfx Container" type="Node" parent="." unique_id=1056099129]
+
+[node name="Music Container" type="Node" parent="." unique_id=2106468935]

@@ -34,8 +34,7 @@ func _ready() -> void:
 func changeScene( nextScene: String, dictNeeded: String = "level", transitionType: String = Transitionalmanager.defaultTransition):
 	#Making sure that I can change it to more than just levels without having to write a lot when calling the function
 	var dict: Dictionary = getDict(dictNeeded)
-	#Print -- Here
-	print("Bored")
+	
 	if not dict.has(nextScene):
 		push_error("Yo you put the wrong Scene name in or the scene just ain't added yet. Fix it now!")
 		return
@@ -76,8 +75,6 @@ func switchSceneTo(scenePath: String, addTransition: bool = true):
 	
 	if Gamemanager.currentScene:
 		Gamemanager.currentScene.queue_free()
-		#Print -- Here
-	print("Bored")
 	
 	Gamemanager.currentScene = newScene
 	Gamemanager.sceneHolder.add_child(newScene)
