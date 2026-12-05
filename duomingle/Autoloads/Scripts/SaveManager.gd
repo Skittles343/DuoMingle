@@ -40,7 +40,7 @@ func deleteLevelData(Name: String = ""):
 
 func isLevelDataThere(Name: String) -> bool:
 	for file in DirAccess.get_files_at(Gamemanager.playerHelper.filePath):
-		if file.begins_with(Name):
+		if file.contains(Name):
 			return true
 		else:
 			continue

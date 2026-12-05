@@ -112,6 +112,7 @@ func handleAnimation():
 func handleDeath():
 	#Print -- Here
 	print("I think ur Dead")
+	Scenemanager.changeScene("Level1")
 
 
 func playAnimation(animationToPlay: String):
