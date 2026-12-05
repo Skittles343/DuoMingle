@@ -18,7 +18,7 @@ func saveLevelData(Name: String, checkPointNum: int):
 	
 	ResourceSaver.save( newLevelData, resourcePath)
 
-#Next -- I need to find out what To do after you load in a res
+
 func loadLevelData(Name: String):
 	var dictResource: Dictionary = {}
 	var loadedResource: LevelData = ResourceLoader.load(Gamemanager.playerHelper.filePath + Name + ".tres")

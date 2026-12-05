@@ -2,7 +2,7 @@ extends Node
 
 @onready var marker: Marker2D = $Marker2D
 @export var defaultPosit: Vector2
-#Bug -- For some reason, even though there is a save res, it choses the other doesn't have a save res option.
+
 var filePath: String = "res://Important Systems/Resources/LevelData/"
 var checkableScenes: Dictionary = {}
 var playerPos: Vector2
@@ -36,15 +36,13 @@ func getPlayername(id: int):
 					continue
 
 func getThingsReady():
+	await get_tree().create_timer(0.1).timeout
 	var scene = Gamemanager.sceneHolder.get_child(0).name
 	if SaveManager.isLevelDataThere(scene) == true:
 		var dict = SaveManager.loadLevelData(scene)
-		#Print -- Here
-		print("Yeah")
 		SignalManager.checkPointNumPos.emit(dict["CheckpointId"])
 		
 	elif checkableScenes.has(scene):
-		print("why")
 		SignalManager.checkPointNumPos.emit(0)
 	else:
 		#await disablePlayerGravityMovement(true)
