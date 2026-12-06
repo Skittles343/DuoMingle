@@ -4,6 +4,7 @@ extends Node2D
 
 func _ready() -> void:
 	Gamemanager.playerHelper.appendScene(name, "level", "uid://b1lyeg2nv5f15")
+	SoundManager.playMusic("LevelMusic")
 	checkPointHelper.makeThePoints()
 
 func _exit_tree() -> void:

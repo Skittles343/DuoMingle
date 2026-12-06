@@ -188,107 +188,109 @@ position = Vector2(1896, 209)
 itemHolder = NodePath("../CheckPoint Marker")
 stillMoving = false
 
-[node name="Water" parent="." unique_id=972163667 instance=ExtResource("4_5f2c4")]
+[node name="Death" type="Node2D" parent="." unique_id=566224506]
+
+[node name="Water" parent="Death" unique_id=972163667 instance=ExtResource("4_5f2c4")]
 position = Vector2(866, 225)
 
-[node name="Sprite2D" parent="Water" index="0" unique_id=165151968]
+[node name="Sprite2D" parent="Death/Water" index="0" unique_id=165151968]
 position = Vector2(1.5000057, 10.500003)
 scale = Vector2(0.2578126, 0.30468744)
 
-[node name="CollisionShape2D" parent="Water" index="1" unique_id=241164358]
+[node name="CollisionShape2D" parent="Death/Water" index="1" unique_id=241164358]
 position = Vector2(1.5, 9.5)
 
-[node name="Water2" parent="." unique_id=744673326 instance=ExtResource("4_5f2c4")]
+[node name="Water2" parent="Death" unique_id=744673326 instance=ExtResource("4_5f2c4")]
 position = Vector2(1184, 228)
 
-[node name="Sprite2D" parent="Water2" index="0" unique_id=165151968]
+[node name="Sprite2D" parent="Death/Water2" index="0" unique_id=165151968]
 position = Vector2(1.5000057, 10.500003)
 scale = Vector2(0.2578126, 0.30468744)
 
-[node name="CollisionShape2D" parent="Water2" index="1" unique_id=241164358]
+[node name="CollisionShape2D" parent="Death/Water2" index="1" unique_id=241164358]
 position = Vector2(1.5, 9.5)
 
-[node name="Water3" parent="." unique_id=11243019 instance=ExtResource("4_5f2c4")]
+[node name="Water3" parent="Death" unique_id=11243019 instance=ExtResource("4_5f2c4")]
 position = Vector2(1250, 228)
 
-[node name="Sprite2D" parent="Water3" index="0" unique_id=165151968]
+[node name="Sprite2D" parent="Death/Water3" index="0" unique_id=165151968]
 position = Vector2(1.5000057, 10.500003)
 scale = Vector2(0.2578126, 0.30468744)
 
-[node name="CollisionShape2D" parent="Water3" index="1" unique_id=241164358]
+[node name="CollisionShape2D" parent="Death/Water3" index="1" unique_id=241164358]
 position = Vector2(1.5, 9.5)
 
-[node name="Water4" parent="." unique_id=381712972 instance=ExtResource("4_5f2c4")]
+[node name="Water4" parent="Death" unique_id=381712972 instance=ExtResource("4_5f2c4")]
 position = Vector2(1314, 228)
 
-[node name="Sprite2D" parent="Water4" index="0" unique_id=165151968]
+[node name="Sprite2D" parent="Death/Water4" index="0" unique_id=165151968]
 position = Vector2(1.5000057, 10.500003)
 scale = Vector2(0.2578126, 0.30468744)
 
-[node name="CollisionShape2D" parent="Water4" index="1" unique_id=241164358]
+[node name="CollisionShape2D" parent="Death/Water4" index="1" unique_id=241164358]
 position = Vector2(1.5, 9.5)
 
-[node name="Water5" parent="." unique_id=1749519162 instance=ExtResource("4_5f2c4")]
+[node name="Water5" parent="Death" unique_id=1749519162 instance=ExtResource("4_5f2c4")]
 position = Vector2(1378, 228)
 
-[node name="Sprite2D" parent="Water5" index="0" unique_id=165151968]
+[node name="Sprite2D" parent="Death/Water5" index="0" unique_id=165151968]
 position = Vector2(1.5000057, 10.500003)
 scale = Vector2(0.2578126, 0.30468744)
 
-[node name="CollisionShape2D" parent="Water5" index="1" unique_id=241164358]
+[node name="CollisionShape2D" parent="Death/Water5" index="1" unique_id=241164358]
 position = Vector2(1.5, 9.5)
 
-[node name="Water6" parent="." unique_id=1725798975 instance=ExtResource("4_5f2c4")]
+[node name="Water6" parent="Death" unique_id=1725798975 instance=ExtResource("4_5f2c4")]
 position = Vector2(1538, 228)
 
-[node name="Sprite2D" parent="Water6" index="0" unique_id=165151968]
+[node name="Sprite2D" parent="Death/Water6" index="0" unique_id=165151968]
 position = Vector2(1.5000057, 10.500003)
 scale = Vector2(0.2578126, 0.30468744)
 
-[node name="CollisionShape2D" parent="Water6" index="1" unique_id=241164358]
+[node name="CollisionShape2D" parent="Death/Water6" index="1" unique_id=241164358]
 position = Vector2(1.5, 9.5)
 
-[node name="Water7" parent="." unique_id=740048922 instance=ExtResource("4_5f2c4")]
+[node name="Water7" parent="Death" unique_id=740048922 instance=ExtResource("4_5f2c4")]
 position = Vector2(1570, 228)
 
-[node name="Sprite2D" parent="Water7" index="0" unique_id=165151968]
+[node name="Sprite2D" parent="Death/Water7" index="0" unique_id=165151968]
 position = Vector2(1.5000057, 10.500003)
 scale = Vector2(0.2578126, 0.30468744)
 
-[node name="CollisionShape2D" parent="Water7" index="1" unique_id=241164358]
+[node name="CollisionShape2D" parent="Death/Water7" index="1" unique_id=241164358]
 position = Vector2(1.5, 9.5)
 
-[node name="Water8" parent="." unique_id=1460692497 instance=ExtResource("4_5f2c4")]
+[node name="Water8" parent="Death" unique_id=1460692497 instance=ExtResource("4_5f2c4")]
 position = Vector2(1778, 228)
 
-[node name="Sprite2D" parent="Water8" index="0" unique_id=165151968]
+[node name="Sprite2D" parent="Death/Water8" index="0" unique_id=165151968]
 position = Vector2(1.5000057, 10.500003)
 scale = Vector2(0.2578126, 0.30468744)
 
-[node name="CollisionShape2D" parent="Water8" index="1" unique_id=241164358]
+[node name="CollisionShape2D" parent="Death/Water8" index="1" unique_id=241164358]
 position = Vector2(1.5, 9.5)
 
-[node name="Water9" parent="." unique_id=1022346523 instance=ExtResource("4_5f2c4")]
+[node name="Water9" parent="Death" unique_id=1022346523 instance=ExtResource("4_5f2c4")]
 position = Vector2(1811, 228)
 
-[node name="Sprite2D" parent="Water9" index="0" unique_id=165151968]
+[node name="Sprite2D" parent="Death/Water9" index="0" unique_id=165151968]
 position = Vector2(1.5000057, 10.500003)
 scale = Vector2(0.2578126, 0.30468744)
 
-[node name="CollisionShape2D" parent="Water9" index="1" unique_id=241164358]
+[node name="CollisionShape2D" parent="Death/Water9" index="1" unique_id=241164358]
 position = Vector2(1.5, 9.5)
 
-[node name="Water10" parent="." unique_id=940900276 instance=ExtResource("4_5f2c4")]
+[node name="Water10" parent="Death" unique_id=940900276 instance=ExtResource("4_5f2c4")]
 position = Vector2(1843, 228)
 
-[node name="Sprite2D" parent="Water10" index="0" unique_id=165151968]
+[node name="Sprite2D" parent="Death/Water10" index="0" unique_id=165151968]
 position = Vector2(1.5000057, 10.500003)
 scale = Vector2(0.2578126, 0.30468744)
 
-[node name="CollisionShape2D" parent="Water10" index="1" unique_id=241164358]
+[node name="CollisionShape2D" parent="Death/Water10" index="1" unique_id=241164358]
 position = Vector2(1.5, 9.5)
 
-[node name="WorldBoundary" parent="." unique_id=1854722858 instance=ExtResource("5_5f2c4")]
+[node name="WorldBoundary" parent="Death" unique_id=1854722858 instance=ExtResource("5_5f2c4")]
 position = Vector2(687, 571)
 
 [connection signal="body_entered" from="CheckPointHelper/Sceneer/Checkpoint" to="CheckPointHelper/Sceneer/Checkpoint" method="playerBody"]
@@ -302,13 +304,13 @@ position = Vector2(687, 571)
 [connection signal="body_entered" from="CheckPointHelper/Sceneer/@Area2D@70592" to="CheckPointHelper/Sceneer/@Area2D@70592" method="playerBody"]
 
 [editable path="CheckPointHelper"]
-[editable path="Water"]
-[editable path="Water2"]
-[editable path="Water3"]
-[editable path="Water4"]
-[editable path="Water5"]
-[editable path="Water6"]
-[editable path="Water7"]
-[editable path="Water8"]
-[editable path="Water9"]
-[editable path="Water10"]
+[editable path="Death/Water"]
+[editable path="Death/Water2"]
+[editable path="Death/Water3"]
+[editable path="Death/Water4"]
+[editable path="Death/Water5"]
+[editable path="Death/Water6"]
+[editable path="Death/Water7"]
+[editable path="Death/Water8"]
+[editable path="Death/Water9"]
+[editable path="Death/Water10"]

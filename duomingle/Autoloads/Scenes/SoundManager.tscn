@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://bj4uij5r7uy52"]
 
 [ext_resource type="Script" uid="uid://bu2tm2o8d8lh3" path="res://Autoloads/Scripts/SoundManager.gd" id="1_cgrln"]
+[ext_resource type="AudioStream" uid="uid://btwknk5p7qjy" path="res://Assets/Sounds/Music/Duomingle_LevelSong(Test).wav" id="2_arlm5"]
 
 [node name="SoundManager" type="Node2D" unique_id=911599053 node_paths=PackedStringArray("sfxContainer", "musicContainer")]
 script = ExtResource("1_cgrln")
@@ -10,3 +11,7 @@ musicContainer = NodePath("Music Container")
 [node name="Sfx Container" type="Node" parent="." unique_id=1056099129]
 
 [node name="Music Container" type="Node" parent="." unique_id=2106468935]
+
+[node name="LevelMusic" type="AudioStreamPlayer" parent="Music Container" unique_id=1112362690]
+stream = ExtResource("2_arlm5")
+bus = &"Music"
