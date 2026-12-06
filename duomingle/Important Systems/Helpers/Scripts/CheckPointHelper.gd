@@ -1,6 +1,7 @@
 class_name CheckPointHelper
 extends Node2D
 
+
 @export var checkPointHolder: Node2D
 @export var movingCamera: Camera2D
 @export var checkPointMarker: Node2D

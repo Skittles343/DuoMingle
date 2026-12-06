@@ -4,6 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://bnj2lchqsoyd8" path="res://icon.svg" id="1_kcgql"]
 [ext_resource type="PackedScene" uid="uid://cl8t6y4e77phx" path="res://Important Systems/Liquids/Scene/Water.tscn" id="4_5f2c4"]
 [ext_resource type="PackedScene" uid="uid://d1upn04l3ac1" path="res://Important Systems/Helpers/Scenes/CheckPointHelper.tscn" id="4_j2hew"]
+[ext_resource type="PackedScene" uid="uid://cs8gdqeeb0eaq" path="res://Important Systems/Liquids/Scene/WorldBoundry.tscn" id="5_5f2c4"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_cxajf"]
 texture = ExtResource("1_kcgql")
@@ -137,7 +138,7 @@ script = ExtResource("1_j2hew")
 
 [node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=177966999]
 position = Vector2(227, 255)
-tile_map_data = PackedByteArray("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")
+tile_map_data = PackedByteArray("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AABLAP7/AAAEAAMAAABMAP7/AAAEAAMAAABNAP7/AAAEAAMAAABOAP7/AAAEAAMAAABPAP7/AAAEAAMAAABQAP7/AAAEAAMAAAA9AP//AAAEAAMAAAA+AP//AAAEAAMAAABBAP//AAAEAAMAAABCAP//AAAEAAMAAABFAP//AAAEAAMAAABGAP//AAAEAAMAAABJAP//AAAEAAMAAABKAP//AAAEAAMAAABLAP//AAAEAAMAAABMAP//AAAEAAMAAABNAP//AAAEAAMAAABOAP//AAAEAAMAAABPAP//AAAEAAMAAABQAP//AAAEAAMAAABVAP7/AAAEAAMAAABWAP7/AAAEAAMAAABXAP7/AAAEAAMAAABYAP7/AAAEAAMAAABZAP7/AAAEAAMAAABaAP7/AAAEAAMAAABbAP7/AAAEAAMAAABcAP7/AAAEAAMAAABdAP7/AAAEAAMAAABeAP7/AAAEAAMAAABfAP7/AAAEAAMAAABfAP//AAAEAAMAAABeAP//AAAEAAMAAABdAP//AAAEAAMAAABcAP//AAAEAAMAAABbAP//AAAEAAMAAABaAP//AAAEAAMAAABZAP//AAAEAAMAAABYAP//AAAEAAMAAABXAP//AAAEAAMAAABWAP//AAAEAAMAAABVAP//AAAEAAMAAABmAP7/AAAEAAMAAABnAP7/AAAEAAMAAABoAP7/AAAEAAMAAABpAP7/AAAEAAMAAABqAP7/AAAEAAMAAABrAP7/AAAEAAMAAABmAP//AAAEAAMAAABnAP//AAAEAAMAAABoAP//AAAEAAMAAABpAP//AAAEAAMAAABqAP//AAAEAAMAAABrAP//AAAEAAMAAAA=")
 tile_set = SubResource("TileSet_6kwr1")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=573555567]
@@ -163,30 +164,151 @@ position = Vector2(153, 209)
 position = Vector2(322, 209)
 
 [node name="Mark3" type="Marker2D" parent="CheckPointHelper/CheckPoint Marker" parent_id_path=PackedInt32Array(532586656, 741683844) index="2" unique_id=218273187]
-position = Vector2(499, 209)
+position = Vector2(604, 209)
 
 [node name="Mark4" type="Marker2D" parent="CheckPointHelper/CheckPoint Marker" parent_id_path=PackedInt32Array(532586656, 741683844) index="3" unique_id=1991589867]
-position = Vector2(795, 89)
+position = Vector2(798, 209)
 
 [node name="Mark5" type="Marker2D" parent="CheckPointHelper/CheckPoint Marker" parent_id_path=PackedInt32Array(532586656, 741683844) index="4" unique_id=698167105]
-position = Vector2(795, 89)
+position = Vector2(1022, 209)
 
 [node name="Mark6" type="Marker2D" parent="CheckPointHelper/CheckPoint Marker" parent_id_path=PackedInt32Array(532586656, 741683844) index="5" unique_id=31919446]
-position = Vector2(966, 131)
+position = Vector2(1143, 209)
 
 [node name="Mark7" type="Marker2D" parent="CheckPointHelper/CheckPoint Marker" parent_id_path=PackedInt32Array(532586656, 741683844) index="6" unique_id=970261766]
-position = Vector2(1235, 70)
+position = Vector2(1429, 209)
 
 [node name="Mark8" type="Marker2D" parent="CheckPointHelper/CheckPoint Marker" parent_id_path=PackedInt32Array(532586656, 741683844) index="7" unique_id=731758971]
-position = Vector2(-33, 92)
+position = Vector2(1657, 209)
 
 [node name="Mark9" type="Marker2D" parent="CheckPointHelper/CheckPoint Marker" parent_id_path=PackedInt32Array(532586656, 741683844) index="8" unique_id=1667730116]
-position = Vector2(1408, 61)
+position = Vector2(1896, 209)
 
 [node name="Sceneer" parent="CheckPointHelper" index="2" unique_id=1069337489 node_paths=PackedStringArray("itemHolder")]
 itemHolder = NodePath("../CheckPoint Marker")
+stillMoving = false
 
 [node name="Water" parent="." unique_id=972163667 instance=ExtResource("4_5f2c4")]
-position = Vector2(398, 200)
+position = Vector2(866, 225)
+
+[node name="Sprite2D" parent="Water" index="0" unique_id=165151968]
+position = Vector2(1.5000057, 10.500003)
+scale = Vector2(0.2578126, 0.30468744)
+
+[node name="CollisionShape2D" parent="Water" index="1" unique_id=241164358]
+position = Vector2(1.5, 9.5)
+
+[node name="Water2" parent="." unique_id=744673326 instance=ExtResource("4_5f2c4")]
+position = Vector2(1184, 228)
+
+[node name="Sprite2D" parent="Water2" index="0" unique_id=165151968]
+position = Vector2(1.5000057, 10.500003)
+scale = Vector2(0.2578126, 0.30468744)
+
+[node name="CollisionShape2D" parent="Water2" index="1" unique_id=241164358]
+position = Vector2(1.5, 9.5)
+
+[node name="Water3" parent="." unique_id=11243019 instance=ExtResource("4_5f2c4")]
+position = Vector2(1250, 228)
+
+[node name="Sprite2D" parent="Water3" index="0" unique_id=165151968]
+position = Vector2(1.5000057, 10.500003)
+scale = Vector2(0.2578126, 0.30468744)
+
+[node name="CollisionShape2D" parent="Water3" index="1" unique_id=241164358]
+position = Vector2(1.5, 9.5)
+
+[node name="Water4" parent="." unique_id=381712972 instance=ExtResource("4_5f2c4")]
+position = Vector2(1314, 228)
+
+[node name="Sprite2D" parent="Water4" index="0" unique_id=165151968]
+position = Vector2(1.5000057, 10.500003)
+scale = Vector2(0.2578126, 0.30468744)
+
+[node name="CollisionShape2D" parent="Water4" index="1" unique_id=241164358]
+position = Vector2(1.5, 9.5)
+
+[node name="Water5" parent="." unique_id=1749519162 instance=ExtResource("4_5f2c4")]
+position = Vector2(1378, 228)
+
+[node name="Sprite2D" parent="Water5" index="0" unique_id=165151968]
+position = Vector2(1.5000057, 10.500003)
+scale = Vector2(0.2578126, 0.30468744)
+
+[node name="CollisionShape2D" parent="Water5" index="1" unique_id=241164358]
+position = Vector2(1.5, 9.5)
+
+[node name="Water6" parent="." unique_id=1725798975 instance=ExtResource("4_5f2c4")]
+position = Vector2(1538, 228)
+
+[node name="Sprite2D" parent="Water6" index="0" unique_id=165151968]
+position = Vector2(1.5000057, 10.500003)
+scale = Vector2(0.2578126, 0.30468744)
+
+[node name="CollisionShape2D" parent="Water6" index="1" unique_id=241164358]
+position = Vector2(1.5, 9.5)
+
+[node name="Water7" parent="." unique_id=740048922 instance=ExtResource("4_5f2c4")]
+position = Vector2(1570, 228)
+
+[node name="Sprite2D" parent="Water7" index="0" unique_id=165151968]
+position = Vector2(1.5000057, 10.500003)
+scale = Vector2(0.2578126, 0.30468744)
+
+[node name="CollisionShape2D" parent="Water7" index="1" unique_id=241164358]
+position = Vector2(1.5, 9.5)
+
+[node name="Water8" parent="." unique_id=1460692497 instance=ExtResource("4_5f2c4")]
+position = Vector2(1778, 228)
+
+[node name="Sprite2D" parent="Water8" index="0" unique_id=165151968]
+position = Vector2(1.5000057, 10.500003)
+scale = Vector2(0.2578126, 0.30468744)
+
+[node name="CollisionShape2D" parent="Water8" index="1" unique_id=241164358]
+position = Vector2(1.5, 9.5)
+
+[node name="Water9" parent="." unique_id=1022346523 instance=ExtResource("4_5f2c4")]
+position = Vector2(1811, 228)
+
+[node name="Sprite2D" parent="Water9" index="0" unique_id=165151968]
+position = Vector2(1.5000057, 10.500003)
+scale = Vector2(0.2578126, 0.30468744)
+
+[node name="CollisionShape2D" parent="Water9" index="1" unique_id=241164358]
+position = Vector2(1.5, 9.5)
+
+[node name="Water10" parent="." unique_id=940900276 instance=ExtResource("4_5f2c4")]
+position = Vector2(1843, 228)
+
+[node name="Sprite2D" parent="Water10" index="0" unique_id=165151968]
+position = Vector2(1.5000057, 10.500003)
+scale = Vector2(0.2578126, 0.30468744)
+
+[node name="CollisionShape2D" parent="Water10" index="1" unique_id=241164358]
+position = Vector2(1.5, 9.5)
+
+[node name="WorldBoundary" parent="." unique_id=1854722858 instance=ExtResource("5_5f2c4")]
+position = Vector2(687, 571)
+
+[connection signal="body_entered" from="CheckPointHelper/Sceneer/Checkpoint" to="CheckPointHelper/Sceneer/Checkpoint" method="playerBody"]
+[connection signal="body_entered" from="CheckPointHelper/Sceneer/@Area2D@70585" to="CheckPointHelper/Sceneer/@Area2D@70585" method="playerBody"]
+[connection signal="body_entered" from="CheckPointHelper/Sceneer/@Area2D@70586" to="CheckPointHelper/Sceneer/@Area2D@70586" method="playerBody"]
+[connection signal="body_entered" from="CheckPointHelper/Sceneer/@Area2D@70587" to="CheckPointHelper/Sceneer/@Area2D@70587" method="playerBody"]
+[connection signal="body_entered" from="CheckPointHelper/Sceneer/@Area2D@70588" to="CheckPointHelper/Sceneer/@Area2D@70588" method="playerBody"]
+[connection signal="body_entered" from="CheckPointHelper/Sceneer/@Area2D@70589" to="CheckPointHelper/Sceneer/@Area2D@70589" method="playerBody"]
+[connection signal="body_entered" from="CheckPointHelper/Sceneer/@Area2D@70590" to="CheckPointHelper/Sceneer/@Area2D@70590" method="playerBody"]
+[connection signal="body_entered" from="CheckPointHelper/Sceneer/@Area2D@70591" to="CheckPointHelper/Sceneer/@Area2D@70591" method="playerBody"]
+[connection signal="body_entered" from="CheckPointHelper/Sceneer/@Area2D@70592" to="CheckPointHelper/Sceneer/@Area2D@70592" method="playerBody"]
 
 [editable path="CheckPointHelper"]
+[editable path="Water"]
+[editable path="Water2"]
+[editable path="Water3"]
+[editable path="Water4"]
+[editable path="Water5"]
+[editable path="Water6"]
+[editable path="Water7"]
+[editable path="Water8"]
+[editable path="Water9"]
+[editable path="Water10"]

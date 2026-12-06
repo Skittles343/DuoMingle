@@ -110,8 +110,6 @@ func handleAnimation():
 			currentStateLabel.text = "Death"
 
 func handleDeath():
-	#Print -- Here
-	print("I think ur Dead")
 	Gamemanager.playerHelper.handleDeath()
 	#Scenemanager.changeScene("Level1")
 
