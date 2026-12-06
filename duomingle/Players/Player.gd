@@ -86,10 +86,12 @@ func handleMovement(delta: float):
 			velocity.x += speed * direction.x * delta
 		enumStateMachine.Jump:
 			isJumping = true
+			SoundManager.playSfx("Jump")
 			velocity.y = jumpingForce
 			isJumping = false
 			currentEnumState = enumStateMachine.Idle if direction.x == 0 else enumStateMachine.Moving
 		enumStateMachine.Death:
+			
 			velocity.x = 0
 			handleDeath()
 
@@ -109,6 +111,7 @@ func handleAnimation():
 			currentStateLabel.text = "Death"
 
 func handleDeath():
+	await SoundManager.playSfx("Death")
 	Gamemanager.playerHelper.handleDeath()
 	#Scenemanager.changeScene("Level1")
 

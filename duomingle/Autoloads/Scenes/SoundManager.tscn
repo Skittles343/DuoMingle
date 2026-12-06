@@ -1,7 +1,9 @@
 [gd_scene format=3 uid="uid://bj4uij5r7uy52"]
 
 [ext_resource type="Script" uid="uid://bu2tm2o8d8lh3" path="res://Autoloads/Scripts/SoundManager.gd" id="1_cgrln"]
+[ext_resource type="AudioStream" uid="uid://uld4kioolup6" path="res://Assets/Sounds/Sfx/JumpSFX.wav" id="2_1a47s"]
 [ext_resource type="AudioStream" uid="uid://btwknk5p7qjy" path="res://Assets/Sounds/Music/Duomingle_LevelSong(Test).wav" id="2_arlm5"]
+[ext_resource type="AudioStream" uid="uid://bw5e5qoeysfhr" path="res://Assets/Sounds/Sfx/DeathSFX.wav" id="3_ul7p6"]
 
 [node name="SoundManager" type="Node2D" unique_id=911599053 node_paths=PackedStringArray("sfxContainer", "musicContainer")]
 script = ExtResource("1_cgrln")
@@ -9,6 +11,16 @@ sfxContainer = NodePath("Sfx Container")
 musicContainer = NodePath("Music Container")
 
 [node name="Sfx Container" type="Node" parent="." unique_id=1056099129]
+
+[node name="Jump" type="AudioStreamPlayer" parent="Sfx Container" unique_id=772317278]
+stream = ExtResource("2_1a47s")
+volume_db = -0.8
+bus = &"SFX"
+
+[node name="Death" type="AudioStreamPlayer" parent="Sfx Container" unique_id=1931046401]
+stream = ExtResource("3_ul7p6")
+volume_db = -5.0
+bus = &"SFX"
 
 [node name="Music Container" type="Node" parent="." unique_id=2106468935]
 

@@ -9,7 +9,7 @@ func playSfx(Name: String):
 	for sound in sfxContainer.get_children():
 		if sound.name == Name:
 			sfxToPlay = sound
-			return
+			break
 		continue
 	sfxToPlay.play()
 
