@@ -29,7 +29,7 @@ func _ready() -> void:
 	uiHolder = rootHolder.get_child(1)
 	playerHelper = rootHolder.get_child(2)
 	
-	startFirstScene("TestMap")
+	#startFirstScene("TestMap")
 
 func startFirstScene(initialScene: String):
 	Scenemanager.changeScene(initialScene, "level")

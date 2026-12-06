@@ -44,7 +44,7 @@ func getThingsReady():
 		
 	elif checkableScenes.has(scene):
 		await disablePlayerMovement(true)
-		SignalManager.CheckPointNumPos.emit(3)
+		SignalManager.CheckPointNumPos.emit(0)
 	else:
 		Transitionalmanager.playSceneOpeningTransition()
 

@@ -1,0 +1,66 @@
+[gd_scene format=3 uid="uid://dr7vbkp322bq2"]
+
+[ext_resource type="Theme" uid="uid://jpyipu5ci8t1" path="res://UI/Theme/Sweet.tres" id="1_3tefj"]
+[ext_resource type="Script" uid="uid://b203shesxmg" path="res://UI/Menu/Scripts/MainMenu.gd" id="1_5ytht"]
+
+[node name="MainMenu" type="Control" unique_id=1216358915]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1_3tefj")
+script = ExtResource("1_5ytht")
+
+[node name="PanelContainer" type="PanelContainer" parent="." unique_id=499099173]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TitleLabel" type="Label" parent="PanelContainer" unique_id=203235784]
+layout_mode = 2
+size_flags_vertical = 0
+theme_override_font_sizes/font_size = 64
+text = "Main Menu"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="PanelContainer" unique_id=184391352]
+custom_minimum_size = Vector2(357, 325)
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 8
+theme_override_constants/separation = 84
+
+[node name="MarginContainer" type="MarginContainer" parent="PanelContainer/HBoxContainer" unique_id=529595367]
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer/HBoxContainer" unique_id=464231218]
+custom_minimum_size = Vector2(225, 120)
+layout_mode = 2
+theme_override_constants/separation = 32
+
+[node name="Play" type="Button" parent="PanelContainer/HBoxContainer/VBoxContainer" unique_id=857546866]
+custom_minimum_size = Vector2(52, 48)
+layout_mode = 2
+theme_override_font_sizes/font_size = 35
+text = "Play"
+
+[node name="Options" type="Button" parent="PanelContainer/HBoxContainer/VBoxContainer" unique_id=1601767471]
+custom_minimum_size = Vector2(52, 48)
+layout_mode = 2
+theme_override_font_sizes/font_size = 35
+text = "Options
+"
+
+[node name="Quit" type="Button" parent="PanelContainer/HBoxContainer/VBoxContainer" unique_id=2110978427]
+custom_minimum_size = Vector2(52, 48)
+layout_mode = 2
+theme_override_font_sizes/font_size = 35
+text = "Quit
+"
+
+[connection signal="pressed" from="PanelContainer/HBoxContainer/VBoxContainer/Play" to="." method="playButtonPressed"]
+[connection signal="pressed" from="PanelContainer/HBoxContainer/VBoxContainer/Quit" to="." method="quitButtonPressed"]

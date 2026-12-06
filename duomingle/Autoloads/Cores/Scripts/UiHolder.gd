@@ -8,6 +8,7 @@ extends CanvasLayer
 # UI dictionary
 var UIS: Dictionary = {
 	"PauseMenu": "uid://lu3qutxmrnsc",
+	"MainMenu": "uid://dr7vbkp322bq2",
 }
 #endregion
 
