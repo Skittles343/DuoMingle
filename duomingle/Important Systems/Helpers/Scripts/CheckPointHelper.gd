@@ -11,6 +11,7 @@ var checkPointId: int = 0
 func _ready() -> void:
 	SignalManager.Checked.connect(resetChecked)
 	SignalManager.checkPointNumPos.connect(getCheckPointPos)
+	SignalManager.deathCheckPointNum.connect(deathCheckPointPos)
 
 func makeThePoints():
 	var counter: int = -1
@@ -39,7 +40,7 @@ func resetChecked(id: int):
 	#Scenemanager.changeScene("Level1")
 
 func getCheckPointPos(checkId: int ):
-	await get_tree().create_timer(2.5).timeout
+	await get_tree().create_timer(1.5).timeout
 	for check : CheckPoint in checkPointHolder.get_children():
 		if check.checkId == checkId:
 			movingCamera.position_smoothing_enabled = true
@@ -47,7 +48,11 @@ func getCheckPointPos(checkId: int ):
 			Gamemanager.playerHelper.hasCheckPos(check.global_position + checkPointOffset)
 			resetChecked(check.checkId)
 
-
+func deathCheckPointPos(num: int):
+	var checkId = num
+	for check : CheckPoint in checkPointHolder.get_children():
+		if check.checkId == checkId:
+			Gamemanager.playerHelper.hasCheckPos(check.global_position + checkPointOffset, false)
 
 
 	

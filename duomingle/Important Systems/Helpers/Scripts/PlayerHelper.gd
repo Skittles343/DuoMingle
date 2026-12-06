@@ -69,12 +69,13 @@ func appendScene(Name: String, dictName: String, uid: String):
 	dictArray.append(uid)
 	checkableScenes[Name] = dictArray
 
-func hasCheckPos(pos: Vector2):
+func hasCheckPos(pos: Vector2, open: bool = true):
 	for child in get_children():
 		if child is Player:
 			child.global_position = pos
-	#await disablePlayerGravityMovement(true)
-	Transitionalmanager.playSceneOpeningTransition()
+	if open:
+		#await disablePlayerGravityMovement(true)
+		Transitionalmanager.playSceneOpeningTransition()
 
 #func disablePlayerGravityMovement(should: bool):
 	#for child : Player in get_children():
@@ -88,7 +89,7 @@ func defaultPos():
 
 func handleDeath():
 	var scene = Gamemanager.sceneHolder.get_child(0)
-	SignalManager.checkPointNumPos.emit(scene.checkPointHelper.checkPointId)
+	SignalManager.deathCheckPointNum.emit(scene.checkPointHelper.checkPointId)
 
 #func 
 

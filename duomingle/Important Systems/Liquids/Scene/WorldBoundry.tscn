@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://cs8gdqeeb0eaq"]
+
+[ext_resource type="Script" uid="uid://v0rt3bkw3kgi" path="res://Important Systems/Liquids/Scripts/WorldBoundary.gd" id="1_ob3kp"]
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_lyqo4"]
+
+[node name="WorldBoundary" type="Area2D" unique_id=1854722858]
+collision_layer = 0
+collision_mask = 96
+script = ExtResource("1_ob3kp")
+liquidName = "WorldBoundary"
+
+[node name="Worldy" type="CollisionShape2D" parent="." unique_id=842747146]
+shape = SubResource("WorldBoundaryShape2D_lyqo4")
