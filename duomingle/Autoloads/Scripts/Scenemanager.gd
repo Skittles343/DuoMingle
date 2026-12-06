@@ -56,7 +56,7 @@ func startInitialScene(sceneName: String, dictNeeded: String = "level"):
 	incomingScenePath = ""
 
 func timeToChangeScene():
-	#Gamemanager.playerHelper.disablePlayerGravityMovement(false)
+	Gamemanager.playerHelper.disablePlayerMovement(false)
 	if incomingScenePath == "" :
 		push_error("Yo you def did something wrong. Just telling you bro")
 		return

@@ -7,5 +7,7 @@ signal PlayerHolderYourTime(sceneName: String)
 #Checkpoints
 signal Checked(numId: int)
 #For Player Helper and CheckpointHelper
-signal checkPointNumPos(num: int)
-signal deathCheckPointNum(num: int)
+signal CheckPointNumPos(num: int)
+signal DeathCheckPointNum(num: int)
+#For anything wanting to show a UI
+signal ShowUi(Name: String)

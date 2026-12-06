@@ -40,12 +40,12 @@ func getThingsReady():
 	var scene = Gamemanager.sceneHolder.get_child(0).name
 	if SaveManager.isLevelDataThere(scene) == true:
 		var dict = SaveManager.loadLevelData(scene)
-		SignalManager.checkPointNumPos.emit(dict["CheckpointId"])
+		SignalManager.CheckPointNumPos.emit(dict["CheckpointId"])
 		
 	elif checkableScenes.has(scene):
-		SignalManager.checkPointNumPos.emit(0)
+		await disablePlayerMovement(true)
+		SignalManager.CheckPointNumPos.emit(3)
 	else:
-		#await disablePlayerGravityMovement(true)
 		Transitionalmanager.playSceneOpeningTransition()
 
 func appendScene(Name: String, dictName: String, uid: String):
@@ -74,13 +74,14 @@ func hasCheckPos(pos: Vector2, open: bool = true):
 		if child is Player:
 			child.global_position = pos
 	if open:
-		#await disablePlayerGravityMovement(true)
+		await disablePlayerMovement(true)
 		Transitionalmanager.playSceneOpeningTransition()
 
-#func disablePlayerGravityMovement(should: bool):
-	#for child : Player in get_children():
-		#child.canMove = should
-		#child.gravity = should
+func disablePlayerMovement(should: bool):
+	for child in get_children():
+		if child is Player:
+			child.canMove = should
+		continue
 
 func defaultPos():
 	for child in get_children():
@@ -89,9 +90,13 @@ func defaultPos():
 
 func handleDeath():
 	var scene = Gamemanager.sceneHolder.get_child(0)
-	SignalManager.deathCheckPointNum.emit(scene.checkPointHelper.checkPointId)
+	SignalManager.DeathCheckPointNum.emit(scene.checkPointHelper.checkPointId)
 
-#func 
+func _input(event: InputEvent) -> void:
+	#Input for PauseMenu
+	if event.is_action_pressed("Pause") and Transitionalmanager.isTransitioning == false:
+		Gamemanager.pauseGame(true, "PauseMenu")
+
 
 	
 

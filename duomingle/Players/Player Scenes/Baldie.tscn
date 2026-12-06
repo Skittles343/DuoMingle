@@ -199,6 +199,7 @@ animations = [{
 size = Vector2(8, 17)
 
 [node name="Baldie" type="CharacterBody2D" unique_id=659177573 node_paths=PackedStringArray("animPlayer", "hurtBox")]
+process_mode = 1
 collision_layer = 36
 script = ExtResource("1_imfkr")
 playerName = "Baldie"

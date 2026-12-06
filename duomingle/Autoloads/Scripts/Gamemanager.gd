@@ -28,12 +28,22 @@ func _ready() -> void:
 	sceneHolder = rootHolder.get_child(0)
 	uiHolder = rootHolder.get_child(1)
 	playerHelper = rootHolder.get_child(2)
-	#Transitionalmanager = rootHolder.get_child(3)
 	
 	startFirstScene("TestMap")
 
 func startFirstScene(initialScene: String):
 	Scenemanager.changeScene(initialScene, "level")
+
+
+func pauseGame( shouldPause: bool = true, uiName: String = ""):
+	if shouldPause:
+		get_tree().paused = true
+		SignalManager.ShowUi.emit(uiName)
+	else:
+		get_tree().paused = false
+
+func quitGame():
+	get_tree().quit()
 
 func _exit_tree() -> void:
 	SaveManager.deleteLevelData()

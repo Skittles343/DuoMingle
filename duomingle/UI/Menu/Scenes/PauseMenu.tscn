@@ -1,0 +1,67 @@
+[gd_scene format=3 uid="uid://lu3qutxmrnsc"]
+
+[ext_resource type="Theme" uid="uid://jpyipu5ci8t1" path="res://UI/Theme/Sweet.tres" id="1_7ty1y"]
+[ext_resource type="Script" uid="uid://du5ik5dvkwxnl" path="res://UI/Menu/Scripts/PauseMenu.gd" id="2_bry4w"]
+
+[node name="PauseMenu" type="Control" unique_id=1558542045]
+custom_minimum_size = Vector2(520, 500)
+layout_mode = 3
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -195.0
+offset_top = -180.0
+offset_right = 195.0
+offset_bottom = 180.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1_7ty1y")
+script = ExtResource("2_bry4w")
+
+[node name="PanelContainer" type="PanelContainer" parent="." unique_id=759810633]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TitleLabel" type="Label" parent="PanelContainer" unique_id=2096751541]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 0
+theme_override_font_sizes/font_size = 52
+text = "Paused"
+
+[node name="ButtonVBox" type="VBoxContainer" parent="PanelContainer" unique_id=1848982048]
+custom_minimum_size = Vector2(0, 360)
+layout_mode = 2
+size_flags_vertical = 8
+theme_override_constants/separation = 29
+
+[node name="Play" type="Button" parent="PanelContainer/ButtonVBox" unique_id=42267435]
+custom_minimum_size = Vector2(350, 58)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_font_sizes/font_size = 32
+text = "Play"
+
+[node name="Reset" type="Button" parent="PanelContainer/ButtonVBox" unique_id=358895412]
+custom_minimum_size = Vector2(350, 58)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_font_sizes/font_size = 32
+text = "Reset"
+
+[node name="Quit" type="Button" parent="PanelContainer/ButtonVBox" unique_id=609995191]
+custom_minimum_size = Vector2(350, 58)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_font_sizes/font_size = 32
+text = "Quit
+"
+
+[connection signal="pressed" from="PanelContainer/ButtonVBox/Play" to="." method="playButtonPressed"]
+[connection signal="pressed" from="PanelContainer/ButtonVBox/Quit" to="." method="quitButtonPressed"]

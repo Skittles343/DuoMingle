@@ -293,16 +293,6 @@ position = Vector2(1.5, 9.5)
 [node name="WorldBoundary" parent="Death" unique_id=1854722858 instance=ExtResource("5_5f2c4")]
 position = Vector2(687, 571)
 
-[connection signal="body_entered" from="CheckPointHelper/Sceneer/Checkpoint" to="CheckPointHelper/Sceneer/Checkpoint" method="playerBody"]
-[connection signal="body_entered" from="CheckPointHelper/Sceneer/@Area2D@70585" to="CheckPointHelper/Sceneer/@Area2D@70585" method="playerBody"]
-[connection signal="body_entered" from="CheckPointHelper/Sceneer/@Area2D@70586" to="CheckPointHelper/Sceneer/@Area2D@70586" method="playerBody"]
-[connection signal="body_entered" from="CheckPointHelper/Sceneer/@Area2D@70587" to="CheckPointHelper/Sceneer/@Area2D@70587" method="playerBody"]
-[connection signal="body_entered" from="CheckPointHelper/Sceneer/@Area2D@70588" to="CheckPointHelper/Sceneer/@Area2D@70588" method="playerBody"]
-[connection signal="body_entered" from="CheckPointHelper/Sceneer/@Area2D@70589" to="CheckPointHelper/Sceneer/@Area2D@70589" method="playerBody"]
-[connection signal="body_entered" from="CheckPointHelper/Sceneer/@Area2D@70590" to="CheckPointHelper/Sceneer/@Area2D@70590" method="playerBody"]
-[connection signal="body_entered" from="CheckPointHelper/Sceneer/@Area2D@70591" to="CheckPointHelper/Sceneer/@Area2D@70591" method="playerBody"]
-[connection signal="body_entered" from="CheckPointHelper/Sceneer/@Area2D@70592" to="CheckPointHelper/Sceneer/@Area2D@70592" method="playerBody"]
-
 [editable path="CheckPointHelper"]
 [editable path="Death/Water"]
 [editable path="Death/Water2"]

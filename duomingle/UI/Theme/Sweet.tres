@@ -1,0 +1,50 @@
+[gd_resource type="Theme" format=3 uid="uid://jpyipu5ci8t1"]
+
+[ext_resource type="FontFile" uid="uid://cbqk2x63dk2lm" path="res://Assets/Font/CutePixel.ttf" id="1_t3kge"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_51o3a"]
+bg_color = Color(0.87058824, 0.6392157, 0.54509807, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.15686275, 0.15686275, 0.18039216, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_40h7d"]
+bg_color = Color(1, 0.9019608, 0.7764706, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.15686275, 0.15686275, 0.18039216, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_t3kge"]
+bg_color = Color(0.87058824, 0.6392157, 0.54509807, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.15686275, 0.15686275, 0.18039216, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8833u"]
+bg_color = Color(0.34324038, 0.5246629, 0.24703068, 1)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(0.15686275, 0.15686275, 0.18039216, 1)
+
+[resource]
+Button/colors/font_color = Color(0.15686275, 0.15686275, 0.18039216, 1)
+Button/colors/font_hover_color = Color(0.15686275, 0.15686275, 0.18039216, 1)
+Button/colors/font_pressed_color = Color(0.15686275, 0.15686275, 0.18039216, 1)
+Button/fonts/font = ExtResource("1_t3kge")
+Button/styles/hover = SubResource("StyleBoxFlat_51o3a")
+Button/styles/hover_mirrored = SubResource("StyleBoxFlat_51o3a")
+Button/styles/hover_pressed = SubResource("StyleBoxFlat_51o3a")
+Button/styles/hover_pressed_mirrored = SubResource("StyleBoxFlat_51o3a")
+Button/styles/normal = SubResource("StyleBoxFlat_40h7d")
+Button/styles/normal_mirrored = SubResource("StyleBoxFlat_40h7d")
+Button/styles/pressed = SubResource("StyleBoxFlat_t3kge")
+Label/colors/font_color = Color(0.87058824, 0.6392157, 0.54509807, 1)
+PanelContainer/styles/panel = SubResource("StyleBoxFlat_8833u")

@@ -108,6 +108,7 @@ _data = {
 }
 
 [node name="Transitionalmanager" type="Node" unique_id=496498065 node_paths=PackedStringArray("animPlayer")]
+process_mode = 3
 script = ExtResource("1_4wqf1")
 animPlayer = NodePath("animPlayer")
 

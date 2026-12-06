@@ -11,8 +11,8 @@ var checkPointId: int = 0
 
 func _ready() -> void:
 	SignalManager.Checked.connect(resetChecked)
-	SignalManager.checkPointNumPos.connect(getCheckPointPos)
-	SignalManager.deathCheckPointNum.connect(deathCheckPointPos)
+	SignalManager.CheckPointNumPos.connect(getCheckPointPos)
+	SignalManager.DeathCheckPointNum.connect(deathCheckPointPos)
 
 func makeThePoints():
 	var counter: int = -1

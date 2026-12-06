@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://chhwr0ekxtuxl"]
+
+[ext_resource type="Script" uid="uid://droehrrxogcc4" path="res://Autoloads/Cores/Scripts/UiHolder.gd" id="1_b0hr0"]
+
+[node name="UiHolder" type="CanvasLayer" unique_id=518725782]
+script = ExtResource("1_b0hr0")
