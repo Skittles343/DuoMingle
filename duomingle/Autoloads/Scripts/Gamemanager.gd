@@ -29,10 +29,12 @@ func _ready() -> void:
 	uiHolder = rootHolder.get_child(1)
 	playerHelper = rootHolder.get_child(2)
 	
-	#startFirstScene("TestMap")
-
+	startFirstScene("DefaultUi")
+	
 func startFirstScene(initialScene: String):
 	Scenemanager.changeScene(initialScene, "level")
+	await get_tree().create_timer(0.5).timeout
+	SignalManager.ShowUi.emit("MainMenu")
 
 
 func pauseGame( shouldPause: bool = true, uiName: String = ""):

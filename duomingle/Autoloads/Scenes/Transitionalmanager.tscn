@@ -116,6 +116,7 @@ animPlayer = NodePath("animPlayer")
 libraries/ = SubResource("AnimationLibrary_cx6hs")
 
 [node name="TransLayer" type="CanvasLayer" parent="." unique_id=1861425872]
+layer = 5
 
 [node name="ColorRect1" type="ColorRect" parent="TransLayer" unique_id=1811268934]
 z_index = 10

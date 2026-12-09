@@ -8,12 +8,14 @@ extends Node
 var levelDict = {
 	"TestMap": "uid://b1lyeg2nv5f15",
 	"Level1": "uid://c8vk2k046lbmy",
+	"DefaultUi": "uid://c8gsps82oym5m",
 }
 
 var uiDict = { }
 
 var playersDict = {
-	"BaldPlayer": "uid://c81x2esc5p8ms",
+	"Baldie": "uid://c81x2esc5p8ms",
+	"Hatio": "uid://dc3otgdugmsrd",
 }
 
 var impDict = { }
