@@ -1,0 +1,41 @@
+[gd_scene format=3 uid="uid://b3b5rf8mdyuy4"]
+
+[ext_resource type="Theme" uid="uid://jpyipu5ci8t1" path="res://UI/Theme/Sweet.tres" id="1_wtlth"]
+
+[node name="PlayerSelectionMenu" type="Control" unique_id=630676300]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1_wtlth")
+
+[node name="PanelContainer" type="PanelContainer" parent="." unique_id=1976458867]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer" unique_id=447360072]
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="PanelContainer/VBoxContainer" unique_id=842132409]
+layout_mode = 2
+
+[node name="PanelContainer" type="PanelContainer" parent="PanelContainer/VBoxContainer" unique_id=675498694]
+layout_mode = 2
+
+[node name="CenterContainer" type="CenterContainer" parent="PanelContainer/VBoxContainer" unique_id=1718799642]
+layout_mode = 2
+
+[node name="ScrollContainer" type="ScrollContainer" parent="PanelContainer/VBoxContainer/CenterContainer" unique_id=639309040]
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="PanelContainer/VBoxContainer/CenterContainer/ScrollContainer" unique_id=1342078011]
+layout_mode = 2
+
+[node name="PanelContainer" type="PanelContainer" parent="PanelContainer/VBoxContainer/CenterContainer/ScrollContainer" unique_id=1378655885]
+layout_mode = 2
