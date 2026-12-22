@@ -1,5 +1,6 @@
 @icon("uid://bfqtrkh5hrfye")
 extends Node2D
+#Next -- Once I am done with the player selection menu, I need to make sure that camera is its own scene for repitive reasons
 @onready var checkPointHelper: CheckPointHelper = $CheckPointHelper
 
 func _ready() -> void:

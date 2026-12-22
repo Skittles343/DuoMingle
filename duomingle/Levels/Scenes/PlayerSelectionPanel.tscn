@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://buw8imk64o3ku"]
+
+[ext_resource type="Theme" uid="uid://jpyipu5ci8t1" path="res://UI/Theme/Sweet.tres" id="1_xhh0v"]
+[ext_resource type="Script" uid="uid://bqdox5r4a4o1x" path="res://UI/Panels/Scripts/PlayerSelectionPanel.gd" id="2_82ymq"]
+[ext_resource type="Texture2D" uid="uid://81co3sm04uxa" path="res://Assets/Art/Players/WitchHaCt.png" id="2_acclk"]
+
+[node name="PLSEPE" type="PanelContainer" unique_id=1652285162 node_paths=PackedStringArray("nameLabel", "photoTexture")]
+custom_minimum_size = Vector2(100, 256)
+offset_right = 40.0
+offset_bottom = 40.0
+theme = ExtResource("1_xhh0v")
+script = ExtResource("2_82ymq")
+nameLabel = NodePath("Name")
+photoTexture = NodePath("Photo")
+
+[node name="Photo" type="TextureRect" parent="." unique_id=1102900106]
+custom_minimum_size = Vector2(64, 128)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("2_acclk")
+
+[node name="Name" type="Label" parent="." unique_id=1077379550]
+layout_mode = 2
+size_flags_vertical = 8
+theme_override_font_sizes/font_size = 31
+text = "Baldio"
+horizontal_alignment = 1
