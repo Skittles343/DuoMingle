@@ -18,5 +18,5 @@ checkPointOffset = Vector2(150, 0)
 [node name="Sceneer" type="Node2D" parent="." unique_id=1069337489 node_paths=PackedStringArray("itemHolder")]
 script = ExtResource("3_yviwq")
 scene = ExtResource("2_xhfth")
-itemHolder = NodePath("../CheckPoint Marker")
+itemHolder = NodePath("../CheckPoint  Holder")
 stillMoving = true

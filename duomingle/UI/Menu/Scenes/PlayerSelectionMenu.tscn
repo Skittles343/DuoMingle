@@ -1,20 +1,12 @@
 [gd_scene format=3 uid="uid://b3b5rf8mdyuy4"]
 
 [ext_resource type="Theme" uid="uid://jpyipu5ci8t1" path="res://UI/Theme/Sweet.tres" id="1_wtlth"]
-[ext_resource type="PackedScene" uid="uid://buw8imk64o3ku" path="res://Levels/Scenes/PlayerSelectionPanel.tscn" id="2_hchx2"]
 
 [node name="PlayerSelectionMenu" type="Control" unique_id=630676300]
-custom_minimum_size = Vector2(320, 360)
 layout_mode = 3
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = -160.0
-offset_top = -180.0
-offset_right = 160.0
-offset_bottom = 180.0
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 theme = ExtResource("1_wtlth")
@@ -29,69 +21,21 @@ grow_vertical = 2
 
 [node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer" unique_id=447360072]
 layout_mode = 2
-theme_override_constants/separation = 16
 
-[node name="MarginContainer" type="MarginContainer" parent="PanelContainer/VBoxContainer" unique_id=1741518924]
+[node name="MarginContainer" type="MarginContainer" parent="PanelContainer/VBoxContainer" unique_id=842132409]
+layout_mode = 2
+
+[node name="PanelContainer" type="PanelContainer" parent="PanelContainer/VBoxContainer" unique_id=675498694]
 layout_mode = 2
 
 [node name="CenterContainer" type="CenterContainer" parent="PanelContainer/VBoxContainer" unique_id=1718799642]
-custom_minimum_size = Vector2(250, 250)
 layout_mode = 2
-size_flags_horizontal = 4
 
 [node name="ScrollContainer" type="ScrollContainer" parent="PanelContainer/VBoxContainer/CenterContainer" unique_id=639309040]
-custom_minimum_size = Vector2(250, 250)
 layout_mode = 2
 
-[node name="GridContainer" type="GridContainer" parent="PanelContainer/VBoxContainer/CenterContainer/ScrollContainer" unique_id=93915681]
-layout_mode = 2
-theme_override_constants/h_separation = 10
-theme_override_constants/v_separation = 15
-columns = 2
-
-[node name="PLSEPE" parent="PanelContainer/VBoxContainer/CenterContainer/ScrollContainer/GridContainer" unique_id=1652285162 instance=ExtResource("2_hchx2")]
+[node name="MarginContainer" type="MarginContainer" parent="PanelContainer/VBoxContainer/CenterContainer/ScrollContainer" unique_id=1342078011]
 layout_mode = 2
 
-[node name="PLSEPE2" parent="PanelContainer/VBoxContainer/CenterContainer/ScrollContainer/GridContainer" unique_id=457674722 instance=ExtResource("2_hchx2")]
+[node name="PanelContainer" type="PanelContainer" parent="PanelContainer/VBoxContainer/CenterContainer/ScrollContainer" unique_id=1378655885]
 layout_mode = 2
-
-[node name="PLSEPE3" parent="PanelContainer/VBoxContainer/CenterContainer/ScrollContainer/GridContainer" unique_id=1428733434 instance=ExtResource("2_hchx2")]
-layout_mode = 2
-
-[node name="PLSEPE4" parent="PanelContainer/VBoxContainer/CenterContainer/ScrollContainer/GridContainer" unique_id=1932983512 instance=ExtResource("2_hchx2")]
-layout_mode = 2
-
-[node name="Bottom Buttons" type="HBoxContainer" parent="PanelContainer/VBoxContainer" unique_id=354325337]
-custom_minimum_size = Vector2(300, 50)
-layout_mode = 2
-size_flags_horizontal = 4
-theme_override_constants/separation = 54
-
-[node name="Player" type="Button" parent="PanelContainer/VBoxContainer/Bottom Buttons" unique_id=1018172402]
-custom_minimum_size = Vector2(64, 64)
-layout_mode = 2
-theme_override_font_sizes/font_size = 53
-text = "P"
-
-[node name="Done" type="Button" parent="PanelContainer/VBoxContainer/Bottom Buttons" unique_id=2105584887]
-custom_minimum_size = Vector2(64, 64)
-layout_mode = 2
-theme_override_font_sizes/font_size = 53
-text = "D"
-
-[node name="Player3" type="Button" parent="PanelContainer/VBoxContainer/Bottom Buttons" unique_id=682057587]
-custom_minimum_size = Vector2(64, 64)
-layout_mode = 2
-theme_override_font_sizes/font_size = 53
-
-[node name="Close" type="Button" parent="." unique_id=2145530915]
-custom_minimum_size = Vector2(48, 48)
-layout_mode = 1
-anchors_preset = 1
-anchor_left = 1.0
-anchor_right = 1.0
-offset_left = -7.0
-offset_top = -27.0
-offset_right = 25.0
-offset_bottom = 5.0
-grow_horizontal = 0

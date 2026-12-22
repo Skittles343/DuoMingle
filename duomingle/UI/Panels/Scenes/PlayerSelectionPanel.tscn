@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://buw8imk64o3ku"]
+
+[node name="PLSEPE" type="PanelContainer" unique_id=1652285162]
+offset_right = 40.0
+offset_bottom = 40.0
