@@ -21,8 +21,6 @@ func removeData():
 
 func _gui_input(event: InputEvent) -> void:
 	if event is InputEventMouseButton and event.button_index == MouseButton.MOUSE_BUTTON_LEFT and event.is_pressed():
-		#Print -- Here
-		print("I work")
 		SignalManager.PlayerPanelPressed.emit(selectionRes)
 
 func mouseEntered() -> void:

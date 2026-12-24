@@ -95,3 +95,4 @@ text = "C"
 
 [connection signal="pressed" from="PanelContainer/VBoxContainer/Bottom Buttons/PlayerNum" to="." method="playerNumButtonPressed"]
 [connection signal="pressed" from="PanelContainer/VBoxContainer/Bottom Buttons/Confirm" to="." method="confirmButtonPressed"]
+[connection signal="pressed" from="Close" to="." method="closeButtonPressed"]

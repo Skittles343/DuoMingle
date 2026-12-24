@@ -1,7 +1,7 @@
 class_name PlayerSelectionMenu
 extends Control
 
-#Todo -- I may come back and add a back button to restore a selection, maybe!
+#Later -- I may come back and add a back button to restore a selection, maybe!
 
 @export var playerPanel: PackedScene
 @export var gridContainer: GridContainer
@@ -50,12 +50,17 @@ func confirmButtonPressed():
 	confirmButton.focus_mode = Control.FOCUS_NONE
 
 func playerNumButtonPressed():
-	
 	if currentId == 1:
 		currentId = 2
 	elif currentId == 2:
 		currentId = 1
+		
+	playerNumButton.focus_mode = Control.FOCUS_NONE
 
+func closeButtonPressed():
+	Scenemanager.changeScene("DefaultUi")
+	await get_tree().create_timer(0.5).timeout
+	SignalManager.ShowUi.emit("MainMenu")
 
 
 	
