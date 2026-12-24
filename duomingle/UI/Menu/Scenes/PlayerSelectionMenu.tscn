@@ -4,7 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://buw8imk64o3ku" path="res://UI/Panels/Scene/PlayerSelectionPanel.tscn" id="2_hchx2"]
 [ext_resource type="Script" uid="uid://jhh0wa00ww3e" path="res://UI/Menu/Scripts/PlayerSelectionMenu.gd" id="2_wxkpx"]
 
-[node name="PlayerSelectionMenu" type="Control" unique_id=630676300 node_paths=PackedStringArray("gridContainer")]
+[node name="PlayerSelectionMenu" type="Control" unique_id=630676300 node_paths=PackedStringArray("gridContainer", "playerNumButton", "confirmButton", "closeButton")]
 custom_minimum_size = Vector2(320, 360)
 layout_mode = 3
 anchors_preset = 8
@@ -22,6 +22,9 @@ theme = ExtResource("1_wtlth")
 script = ExtResource("2_wxkpx")
 playerPanel = ExtResource("2_hchx2")
 gridContainer = NodePath("PanelContainer/VBoxContainer/CenterContainer/ScrollContainer/GridContainer")
+playerNumButton = NodePath("PanelContainer/VBoxContainer/Bottom Buttons/Player")
+confirmButton = NodePath("PanelContainer/VBoxContainer/Bottom Buttons/Confirm")
+closeButton = NodePath("Close")
 
 [node name="PanelContainer" type="PanelContainer" parent="." unique_id=1976458867]
 layout_mode = 1
@@ -65,7 +68,7 @@ layout_mode = 2
 theme_override_font_sizes/font_size = 53
 text = "P"
 
-[node name="Done" type="Button" parent="PanelContainer/VBoxContainer/Bottom Buttons" unique_id=2105584887]
+[node name="Confirm" type="Button" parent="PanelContainer/VBoxContainer/Bottom Buttons" unique_id=2105584887]
 custom_minimum_size = Vector2(64, 64)
 layout_mode = 2
 theme_override_font_sizes/font_size = 53
@@ -89,3 +92,5 @@ offset_bottom = 5.0
 grow_horizontal = 0
 theme_override_font_sizes/font_size = 44
 text = "C"
+
+[connection signal="pressed" from="PanelContainer/VBoxContainer/Bottom Buttons/Confirm" to="." method="confirmButtonPressed"]

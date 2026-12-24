@@ -2,8 +2,12 @@ class_name PlayerSelectionPanel
 extends PanelContainer
 
 var selectionRes: PlayerSelectionData
+var wait: bool
 @export var nameLabel: Label
 @export var photoTexture: TextureRect 
+
+func _ready() -> void:
+	SignalManager.stillWait.connect(stillWait)
 
 func receiveData(dataRes: PlayerSelectionData):
 	selectionRes = dataRes
@@ -25,8 +29,18 @@ func mouseEntered() -> void:
 	scale = Vector2(1.10, 1.10)
 
 func mouseExited() -> void:
-	scale = Vector2(1.0, 1.0)
+	if !(wait) :
+		scale = Vector2(1.0, 1.0)
+
+
+func stillWait(water: bool, playerData: PlayerSelectionData):
 	
+	if playerData == null or playerData != selectionRes:
+		wait = false
+		scale = Vector2(1.0, 1.0)
+	else:
+		wait = water
+
 
 
 

@@ -1,15 +1,22 @@
 class_name PlayerSelectionMenu
 extends Control
 
+#Todo -- I may come back and add a back button to restore a selection, maybe!
 
 @export var playerPanel: PackedScene
 @export var gridContainer: GridContainer
+@export var playerNumButton: Button
+@export var confirmButton: Button
+@export var closeButton: Button
 var filePath: String = "res://Important Systems/Resources/PlayerSelectionData/"
 var currentId: int
+var tempPlayerData: PlayerSelectionData
+var readyToSpawn: bool
 
 
 func _ready() -> void:
 	currentId = 1
+	readyToSpawn = false
 	SignalManager.PlayerPanelPressed.connect(spawnPlayer)
 	spawnPanel()
 
@@ -20,16 +27,27 @@ func spawnPanel():
 		var loadedPlayerRes = ResourceLoader.load(filePath + playerRes)
 		instantiatedPanel.receiveData(loadedPlayerRes)
 
-func spawnPlayer(playerName: PlayerSelectionData):
-	var oldPlayerName = Gamemanager.playerHelper.getPlayerName(currentId)
-	Gamemanager.playerHelper.removePlayerChild(oldPlayerName, currentId)
-	Gamemanager.playerHelper.addPlayerChild(playerName.playerScene, currentId)
+func spawnPlayer(playerData: PlayerSelectionData):
+	readyToSpawn = true
+	tempPlayerData = playerData
+	SignalManager.stillWait.emit(true, tempPlayerData)
+
+
+func confirmButtonPressed():
+	if readyToSpawn:
+		var oldPlayerName = Gamemanager.playerHelper.getPlayerName(currentId)
+		Gamemanager.playerHelper.removePlayerChild(oldPlayerName, currentId)
+		Gamemanager.playerHelper.addPlayerChild(tempPlayerData.playerScene, currentId)
 	
 	if currentId == 1:
 		currentId = 2
 	elif currentId == 2:
 		currentId = 1
-
+	
+	readyToSpawn = false
+	tempPlayerData = null
+	SignalManager.stillWait.emit(false, null)
+	confirmButton.focus_mode = Control.FOCUS_NONE
 
 	
 
