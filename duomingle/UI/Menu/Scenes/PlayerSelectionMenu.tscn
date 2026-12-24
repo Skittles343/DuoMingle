@@ -22,7 +22,7 @@ theme = ExtResource("1_wtlth")
 script = ExtResource("2_wxkpx")
 playerPanel = ExtResource("2_hchx2")
 gridContainer = NodePath("PanelContainer/VBoxContainer/CenterContainer/ScrollContainer/GridContainer")
-playerNumButton = NodePath("PanelContainer/VBoxContainer/Bottom Buttons/Player")
+playerNumButton = NodePath("PanelContainer/VBoxContainer/Bottom Buttons/PlayerNum")
 confirmButton = NodePath("PanelContainer/VBoxContainer/Bottom Buttons/Confirm")
 closeButton = NodePath("Close")
 
@@ -62,7 +62,7 @@ layout_mode = 2
 size_flags_horizontal = 4
 theme_override_constants/separation = 54
 
-[node name="Player" type="Button" parent="PanelContainer/VBoxContainer/Bottom Buttons" unique_id=1018172402]
+[node name="PlayerNum" type="Button" parent="PanelContainer/VBoxContainer/Bottom Buttons" unique_id=1018172402]
 custom_minimum_size = Vector2(64, 64)
 layout_mode = 2
 theme_override_font_sizes/font_size = 53
@@ -93,4 +93,5 @@ grow_horizontal = 0
 theme_override_font_sizes/font_size = 44
 text = "C"
 
+[connection signal="pressed" from="PanelContainer/VBoxContainer/Bottom Buttons/PlayerNum" to="." method="playerNumButtonPressed"]
 [connection signal="pressed" from="PanelContainer/VBoxContainer/Bottom Buttons/Confirm" to="." method="confirmButtonPressed"]

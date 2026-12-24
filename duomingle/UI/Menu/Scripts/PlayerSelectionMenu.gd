@@ -49,7 +49,12 @@ func confirmButtonPressed():
 	SignalManager.stillWait.emit(false, null)
 	confirmButton.focus_mode = Control.FOCUS_NONE
 
+func playerNumButtonPressed():
 	
+	if currentId == 1:
+		currentId = 2
+	elif currentId == 2:
+		currentId = 1
 
 
 
