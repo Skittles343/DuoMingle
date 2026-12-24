@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="PlayerSelectionData" format=3 uid="uid://bg4fiylhcjlqt"]
+
+[ext_resource type="Script" uid="uid://cutyyfuhy7y4y" path="res://Important Systems/Resources/Scripts/PlayerSelectionData.gd" id="1_s3wrj"]
+[ext_resource type="Texture2D" uid="uid://81co3sm04uxa" path="res://Assets/Art/Players/WitchHaCt.png" id="1_uvfgg"]
+[ext_resource type="PackedScene" uid="uid://dc3otgdugmsrd" path="res://Players/Player Scenes/Hatio.tscn" id="2_tc6dk"]
+
+[resource]
+script = ExtResource("1_s3wrj")
+nameId = &"hatio"
+name = "Hatio"
+playerImage = ExtResource("1_uvfgg")
+playerScene = ExtResource("2_tc6dk")
+metadata/_custom_type_script = "uid://cutyyfuhy7y4y"

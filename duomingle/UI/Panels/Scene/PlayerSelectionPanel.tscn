@@ -26,3 +26,6 @@ size_flags_vertical = 8
 theme_override_font_sizes/font_size = 31
 text = "Baldio"
 horizontal_alignment = 1
+
+[connection signal="mouse_entered" from="." to="." method="mouseEntered"]
+[connection signal="mouse_exited" from="." to="." method="mouseExited"]

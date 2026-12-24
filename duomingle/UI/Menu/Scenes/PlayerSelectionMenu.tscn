@@ -4,7 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://buw8imk64o3ku" path="res://UI/Panels/Scene/PlayerSelectionPanel.tscn" id="2_hchx2"]
 [ext_resource type="Script" uid="uid://jhh0wa00ww3e" path="res://UI/Menu/Scripts/PlayerSelectionMenu.gd" id="2_wxkpx"]
 
-[node name="PlayerSelectionMenu" type="Control" unique_id=630676300]
+[node name="PlayerSelectionMenu" type="Control" unique_id=630676300 node_paths=PackedStringArray("gridContainer")]
 custom_minimum_size = Vector2(320, 360)
 layout_mode = 3
 anchors_preset = 8
@@ -20,6 +20,8 @@ grow_horizontal = 2
 grow_vertical = 2
 theme = ExtResource("1_wtlth")
 script = ExtResource("2_wxkpx")
+playerPanel = ExtResource("2_hchx2")
+gridContainer = NodePath("PanelContainer/VBoxContainer/CenterContainer/ScrollContainer/GridContainer")
 
 [node name="PanelContainer" type="PanelContainer" parent="." unique_id=1976458867]
 layout_mode = 1
@@ -47,21 +49,9 @@ layout_mode = 2
 
 [node name="GridContainer" type="GridContainer" parent="PanelContainer/VBoxContainer/CenterContainer/ScrollContainer" unique_id=93915681]
 layout_mode = 2
-theme_override_constants/h_separation = 10
+theme_override_constants/h_separation = 25
 theme_override_constants/v_separation = 15
 columns = 2
-
-[node name="PLSEPE" parent="PanelContainer/VBoxContainer/CenterContainer/ScrollContainer/GridContainer" unique_id=1652285162 instance=ExtResource("2_hchx2")]
-layout_mode = 2
-
-[node name="PLSEPE2" parent="PanelContainer/VBoxContainer/CenterContainer/ScrollContainer/GridContainer" unique_id=457674722 instance=ExtResource("2_hchx2")]
-layout_mode = 2
-
-[node name="PLSEPE3" parent="PanelContainer/VBoxContainer/CenterContainer/ScrollContainer/GridContainer" unique_id=1428733434 instance=ExtResource("2_hchx2")]
-layout_mode = 2
-
-[node name="PLSEPE4" parent="PanelContainer/VBoxContainer/CenterContainer/ScrollContainer/GridContainer" unique_id=1932983512 instance=ExtResource("2_hchx2")]
-layout_mode = 2
 
 [node name="Bottom Buttons" type="HBoxContainer" parent="PanelContainer/VBoxContainer" unique_id=354325337]
 custom_minimum_size = Vector2(300, 50)

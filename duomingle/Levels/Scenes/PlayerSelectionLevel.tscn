@@ -147,6 +147,7 @@ tile_map_data = PackedByteArray("AAAOAP7/AAACAAIAAAAOAP//AAAEAAQAAAAPAP7/AAACAAI
 tile_set = SubResource("TileSet_b0qdw")
 
 [node name="CheckPointHelper" parent="." unique_id=532586656 instance=ExtResource("4_qwa4o")]
+visible = false
 position = Vector2(363, 130)
 
 [node name="Marker2D" type="Marker2D" parent="CheckPointHelper/CheckPoint Marker" parent_id_path=PackedInt32Array(532586656, 741683844) index="0" unique_id=2139321650]

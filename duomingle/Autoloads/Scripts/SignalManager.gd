@@ -11,3 +11,5 @@ signal CheckPointNumPos(num: int)
 signal DeathCheckPointNum(num: int)
 #For anything wanting to show a UI
 signal ShowUi(Name: String)
+#For PlayerSelectionPanel and PlayerSelectionMenu
+signal PlayerPanelPressed(playerName: String)

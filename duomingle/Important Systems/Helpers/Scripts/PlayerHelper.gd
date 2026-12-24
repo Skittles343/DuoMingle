@@ -10,14 +10,12 @@ var playerPos: Vector2
 func _ready() -> void:
 	SignalManager.PlayerHolderYourTime.connect(getThingsReady)
 
-func addPlayerChild(playerToAdd: String, id: int):
-	var packedPlayerScene: PackedScene = load(playerToAdd)
-	if not packedPlayerScene == null:
-		push_error("Sorry but this player's uid isn't working in the Player Helper")
-		
-		var instantiatedPlayerScene := packedPlayerScene.instantiate()
-		instantiatedPlayerScene.playerId = id
-		add_child(instantiatedPlayerScene)
+func addPlayerChild(playerToAdd: PackedScene, id: int):
+
+	var instantiatedPlayerScene := playerToAdd.instantiate()
+	instantiatedPlayerScene.playerId = id
+	add_child(instantiatedPlayerScene)
+	SignalManager.DeathCheckPointNum.emit(0)
 
 func removePlayerChild(playerToRemove: String, id :int):
 	for players in get_children():
@@ -26,14 +24,14 @@ func removePlayerChild(playerToRemove: String, id :int):
 				players.queue_free()
 				return
 
-func getPlayername(id: int):
+func getPlayerName(id: int):
 	if id > 2 or id <= 0:
 		push_error(" Why in the word is the inputed id '%s' ?" % id)
 	for players in get_children():
 			if players is Player:
 				if players.playerId == id:
 					return players.playerName
-					continue
+				continue
 
 func getThingsReady():
 	await get_tree().create_timer(0.1).timeout

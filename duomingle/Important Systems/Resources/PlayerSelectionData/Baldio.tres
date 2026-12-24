@@ -2,10 +2,12 @@
 
 [ext_resource type="Script" uid="uid://cutyyfuhy7y4y" path="res://Important Systems/Resources/Scripts/PlayerSelectionData.gd" id="1_8arwc"]
 [ext_resource type="Texture2D" uid="uid://81co3sm04uxa" path="res://Assets/Art/Players/WitchHaCt.png" id="1_56mk4"]
+[ext_resource type="PackedScene" uid="uid://c81x2esc5p8ms" path="res://Players/Player Scenes/Baldie.tscn" id="2_njtmm"]
 
 [resource]
 script = ExtResource("1_8arwc")
 nameId = &"baldio"
 name = "Baldio"
 playerImage = ExtResource("1_56mk4")
+playerScene = ExtResource("2_njtmm")
 metadata/_custom_type_script = "uid://cutyyfuhy7y4y"
