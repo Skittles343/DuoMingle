@@ -2,6 +2,89 @@
 
 [ext_resource type="Script" uid="uid://cytn6f5d1dbsk" path="res://Important Systems/Checkpoint/Script/Checkpoint.gd" id="1_tjrfe"]
 [ext_resource type="Texture2D" uid="uid://tloehj53ac8b" path="res://Assets/Art/Test Art/Test-Checkpoint(Duomingle).png" id="2_n8d4f"]
+[ext_resource type="Texture2D" uid="uid://438lopry2rjr" path="res://Assets/Art/Test Art/Test-Checkpoint(Duomingle - Face).png" id="2_nt1cv"]
+
+[sub_resource type="Animation" id="Animation_e46rc"]
+resource_name = "Face-Checked"
+length = 0.2
+step = 0.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("sprite:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [ExtResource("2_nt1cv")]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("sprite:frame")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("sprite:self_modulate")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(0.27892697, 0.57156456, 0.28025782, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_xho3q"]
+resource_name = "Face-Halfchecked"
+length = 0.2
+step = 0.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("sprite:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [ExtResource("2_nt1cv")]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("sprite:frame")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [1]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("sprite:self_modulate")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(0.48235297, 0.5294118, 0, 1)]
+}
 
 [sub_resource type="Animation" id="Animation_nt1cv"]
 length = 0.001
@@ -16,6 +99,18 @@ tracks/0/keys = {
 "transitions": PackedFloat32Array(1),
 "update": 0,
 "values": [Color(1, 1, 1, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("sprite:texture")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [ExtResource("2_nt1cv")]
 }
 
 [sub_resource type="Animation" id="Animation_a3mea"]
@@ -45,6 +140,18 @@ tracks/1/keys = {
 "update": 1,
 "values": [0]
 }
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("sprite:texture")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [ExtResource("2_n8d4f")]
+}
 
 [sub_resource type="Animation" id="Animation_aaoiw"]
 resource_name = "Strawberry-Halfchecked"
@@ -72,6 +179,18 @@ tracks/1/keys = {
 "transitions": PackedFloat32Array(1),
 "update": 1,
 "values": [1]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("sprite:texture")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [ExtResource("2_n8d4f")]
 }
 
 [sub_resource type="Animation" id="Animation_n8d4f"]
@@ -104,10 +223,12 @@ tracks/1/keys = {
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_nt1cv"]
 _data = {
+&"Face-Checked": SubResource("Animation_e46rc"),
+&"Face-Halfchecked": SubResource("Animation_xho3q"),
 &"RESET": SubResource("Animation_nt1cv"),
 &"Strawberry-Checked": SubResource("Animation_a3mea"),
 &"Strawberry-Halfchecked": SubResource("Animation_aaoiw"),
-&"Strawberry-Unchecked": SubResource("Animation_n8d4f")
+&"Unchecked": SubResource("Animation_n8d4f")
 }
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_n8d4f"]
@@ -117,13 +238,13 @@ size = Vector2(21, 28)
 collision_layer = 16
 collision_mask = 4
 script = ExtResource("1_tjrfe")
-checkPointNames = Array[String](["Strawberry", "Strawberry", "Strawberry"])
+checkPointNames = Array[String](["Strawberry", "Face", "Strawberry"])
 animPlayer = NodePath("animPlayer")
 sprite = NodePath("sprite")
 collisShape = NodePath("collisShape")
 
 [node name="sprite" type="Sprite2D" parent="." unique_id=82628901]
-texture = ExtResource("2_n8d4f")
+texture = ExtResource("2_nt1cv")
 hframes = 3
 frame = 2
 

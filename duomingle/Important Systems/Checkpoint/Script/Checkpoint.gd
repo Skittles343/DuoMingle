@@ -28,13 +28,13 @@ func _ready() -> void:
 func chooseFoodName() -> void:
 	var randomizedFoodName = checkPointNames.pick_random()
 	foodName = randomizedFoodName
-	animPlayer.play(foodName + "-Unchecked")
+	animPlayer.play("Unchecked")
 
 func resetCheck() -> void:
 	currentlyChecked = false
 	halfChecked = false
 	remainingplayer = 0
-	animPlayer.play(foodName + "-Unchecked")
+	animPlayer.play("Unchecked")
 
 #endregion
 
