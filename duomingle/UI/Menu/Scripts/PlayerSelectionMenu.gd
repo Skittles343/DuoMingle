@@ -2,11 +2,14 @@ class_name PlayerSelectionMenu
 extends Control
 
 #Later -- I may come back and add a back button to restore a selection, maybe!
+#Next -- Decided wheter or not I am making a num cursor or num button.
+#Burning -- I need to find a better way of shawing which player turn it is, Maybe by the cursor method.
 
 @export var playerPanel: PackedScene
 @export var gridContainer: GridContainer
 @export var playerNumButton: Button
 @export var confirmButton: Button
+@export var showCurrentIdButton: Button
 @export var closeButton: Button
 var filePath: String = "res://Important Systems/Resources/PlayerSelectionData/"
 var currentId: int
@@ -15,8 +18,13 @@ var readyToSpawn: bool
 
 
 func _ready() -> void:
+	inistiatePanel()
+
+func inistiatePanel():
 	currentId = 1
 	readyToSpawn = false
+	showCurrentIdButton.disabled = true
+	showCurrentIdButton.text = "P" + str(currentId)
 	SignalManager.PlayerPanelPressed.connect(spawnPlayer)
 	spawnPanel()
 
@@ -46,6 +54,7 @@ func confirmButtonPressed():
 	
 	readyToSpawn = false
 	tempPlayerData = null
+	showCurrentIdButton.text = "P" + str(currentId)
 	SignalManager.stillWait.emit(false, null)
 	confirmButton.focus_mode = Control.FOCUS_NONE
 
@@ -54,6 +63,7 @@ func playerNumButtonPressed():
 		currentId = 2
 	elif currentId == 2:
 		currentId = 1
+	showCurrentIdButton.text = "P" + str(currentId)
 		
 	playerNumButton.focus_mode = Control.FOCUS_NONE
 

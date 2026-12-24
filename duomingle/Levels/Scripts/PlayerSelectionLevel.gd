@@ -1,6 +1,8 @@
 class_name  PlayerSelectionLevel
 extends Node2D
 
+#Later -- I need to add a barrier so the players can't jump off
+
 @onready var checkPointHelper: CheckPointHelper = $CheckPointHelper
 
 func _ready() -> void:

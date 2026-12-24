@@ -4,7 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://buw8imk64o3ku" path="res://UI/Panels/Scene/PlayerSelectionPanel.tscn" id="2_hchx2"]
 [ext_resource type="Script" uid="uid://jhh0wa00ww3e" path="res://UI/Menu/Scripts/PlayerSelectionMenu.gd" id="2_wxkpx"]
 
-[node name="PlayerSelectionMenu" type="Control" unique_id=630676300 node_paths=PackedStringArray("gridContainer", "playerNumButton", "confirmButton", "closeButton")]
+[node name="PlayerSelectionMenu" type="Control" unique_id=630676300 node_paths=PackedStringArray("gridContainer", "playerNumButton", "confirmButton", "showCurrentIdButton", "closeButton")]
 custom_minimum_size = Vector2(320, 360)
 layout_mode = 3
 anchors_preset = 8
@@ -24,6 +24,7 @@ playerPanel = ExtResource("2_hchx2")
 gridContainer = NodePath("PanelContainer/VBoxContainer/CenterContainer/ScrollContainer/GridContainer")
 playerNumButton = NodePath("PanelContainer/VBoxContainer/Bottom Buttons/PlayerNum")
 confirmButton = NodePath("PanelContainer/VBoxContainer/Bottom Buttons/Confirm")
+showCurrentIdButton = NodePath("PanelContainer/VBoxContainer/Bottom Buttons/showCurrentIdButton")
 closeButton = NodePath("Close")
 
 [node name="PanelContainer" type="PanelContainer" parent="." unique_id=1976458867]
@@ -74,7 +75,7 @@ layout_mode = 2
 theme_override_font_sizes/font_size = 53
 text = "D"
 
-[node name="Player3" type="Button" parent="PanelContainer/VBoxContainer/Bottom Buttons" unique_id=682057587]
+[node name="showCurrentIdButton" type="Button" parent="PanelContainer/VBoxContainer/Bottom Buttons" unique_id=682057587]
 custom_minimum_size = Vector2(64, 64)
 layout_mode = 2
 theme_override_font_sizes/font_size = 53
