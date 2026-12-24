@@ -5,7 +5,7 @@
 [ext_resource type="Texture2D" uid="uid://81co3sm04uxa" path="res://Assets/Art/Players/WitchHaCt.png" id="2_acclk"]
 
 [node name="PLSEPE" type="PanelContainer" unique_id=1652285162 node_paths=PackedStringArray("nameLabel", "photoTexture")]
-custom_minimum_size = Vector2(100, 256)
+custom_minimum_size = Vector2(100, 192)
 offset_right = 40.0
 offset_bottom = 40.0
 theme = ExtResource("1_xhh0v")

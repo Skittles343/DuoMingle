@@ -183,8 +183,7 @@ position = Vector2(1657, 209)
 [node name="Mark9" type="Marker2D" parent="CheckPointHelper/CheckPoint Marker" parent_id_path=PackedInt32Array(532586656, 741683844) index="8" unique_id=1667730116]
 position = Vector2(1896, 209)
 
-[node name="Sceneer" parent="CheckPointHelper" index="2" unique_id=1069337489 node_paths=PackedStringArray("itemHolder")]
-itemHolder = NodePath("../CheckPoint Marker")
+[node name="Sceneer" parent="CheckPointHelper" index="2" unique_id=1069337489]
 stillMoving = false
 
 [node name="Death" type="Node2D" parent="." unique_id=566224506]
@@ -291,6 +290,16 @@ position = Vector2(1.5, 9.5)
 
 [node name="WorldBoundary" parent="Death" unique_id=1854722858 instance=ExtResource("5_5f2c4")]
 position = Vector2(687, 571)
+
+[connection signal="body_entered" from="CheckPointHelper/Sceneer/Checkpoint" to="CheckPointHelper/Sceneer/Checkpoint" method="playerBody"]
+[connection signal="body_entered" from="CheckPointHelper/Sceneer/@Area2D@18971" to="CheckPointHelper/Sceneer/@Area2D@18971" method="playerBody"]
+[connection signal="body_entered" from="CheckPointHelper/Sceneer/@Area2D@18972" to="CheckPointHelper/Sceneer/@Area2D@18972" method="playerBody"]
+[connection signal="body_entered" from="CheckPointHelper/Sceneer/@Area2D@18973" to="CheckPointHelper/Sceneer/@Area2D@18973" method="playerBody"]
+[connection signal="body_entered" from="CheckPointHelper/Sceneer/@Area2D@18974" to="CheckPointHelper/Sceneer/@Area2D@18974" method="playerBody"]
+[connection signal="body_entered" from="CheckPointHelper/Sceneer/@Area2D@18975" to="CheckPointHelper/Sceneer/@Area2D@18975" method="playerBody"]
+[connection signal="body_entered" from="CheckPointHelper/Sceneer/@Area2D@18976" to="CheckPointHelper/Sceneer/@Area2D@18976" method="playerBody"]
+[connection signal="body_entered" from="CheckPointHelper/Sceneer/@Area2D@18977" to="CheckPointHelper/Sceneer/@Area2D@18977" method="playerBody"]
+[connection signal="body_entered" from="CheckPointHelper/Sceneer/@Area2D@18978" to="CheckPointHelper/Sceneer/@Area2D@18978" method="playerBody"]
 
 [editable path="CheckPointHelper"]
 [editable path="Death/Water"]

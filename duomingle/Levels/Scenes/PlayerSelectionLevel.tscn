@@ -1,11 +1,12 @@
 [gd_scene format=4 uid="uid://cw52j2tumjfha"]
 
-[ext_resource type="PackedScene" uid="uid://b3b5rf8mdyuy4" path="res://UI/Menu/Scenes/PlayerSelectionMenu.tscn" id="1_8qfgk"]
-[ext_resource type="Texture2D" uid="uid://bnj2lchqsoyd8" path="res://icon.svg" id="2_dtcmn"]
-[ext_resource type="PackedScene" uid="uid://d1upn04l3ac1" path="res://Important Systems/Helpers/Scenes/CheckPointHelper.tscn" id="3_dtcmn"]
+[ext_resource type="Script" uid="uid://dw0reut3b2j6w" path="res://Levels/Scripts/PlayerSelectionLevel.gd" id="1_w6bnr"]
+[ext_resource type="PackedScene" uid="uid://b3b5rf8mdyuy4" path="res://UI/Menu/Scenes/PlayerSelectionMenu.tscn" id="2_0384i"]
+[ext_resource type="Texture2D" uid="uid://bnj2lchqsoyd8" path="res://icon.svg" id="3_s6p1t"]
+[ext_resource type="PackedScene" uid="uid://d1upn04l3ac1" path="res://Important Systems/Helpers/Scenes/CheckPointHelper.tscn" id="4_qwa4o"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_2ohok"]
-texture = ExtResource("2_dtcmn")
+texture = ExtResource("3_s6p1t")
 1:0/0 = 0
 1:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
 2:0/0 = 0
@@ -132,8 +133,9 @@ physics_layer_0/collision_mask = 255
 sources/0 = SubResource("TileSetAtlasSource_2ohok")
 
 [node name="PlayerSelectionLevel" type="Node2D" unique_id=657160935]
+script = ExtResource("1_w6bnr")
 
-[node name="PlayerSelectionMenu" parent="." unique_id=630676300 instance=ExtResource("1_8qfgk")]
+[node name="PlayerSelectionMenu" parent="." unique_id=630676300 instance=ExtResource("2_0384i")]
 offset_left = 0.0
 offset_top = 1.0
 offset_right = 320.0
@@ -144,11 +146,14 @@ position = Vector2(227, 255)
 tile_map_data = PackedByteArray("AAAOAP7/AAACAAIAAAAOAP//AAAEAAQAAAAPAP7/AAACAAIAAAAPAP//AAAEAAQAAAAQAP7/AAACAAIAAAAQAP//AAAEAAQAAAARAP7/AAACAAIAAAARAP//AAAEAAQAAAASAP7/AAACAAIAAAASAP//AAAEAAQAAAATAP7/AAACAAIAAAATAP//AAAEAAQAAAAUAP7/AAACAAIAAAAUAP//AAAEAAQAAAAVAP7/AAACAAIAAAAVAP//AAAEAAQAAAAWAP7/AAACAAIAAAAWAP//AAAEAAQAAAAXAP7/AAACAAIAAAAXAP//AAAEAAQAAAAYAP7/AAACAAIAAAAYAP//AAAEAAQAAAAZAP7/AAACAAIAAAAZAP//AAAEAAQAAAAGAP7/AAAEAAQAAAAGAP//AAAEAAQAAAAHAP7/AAAEAAQAAAAHAP//AAAEAAQAAAAIAP7/AAAEAAQAAAAIAP//AAAEAAQAAAAJAP7/AAAEAAQAAAAJAP//AAAEAAQAAAAKAP7/AAAEAAQAAAAKAP//AAAEAAQAAAALAP7/AAAEAAQAAAALAP//AAAEAAQAAAAMAP7/AAAEAAQAAAAMAP//AAAEAAQAAAANAP7/AAAEAAQAAAANAP//AAAEAAQAAAA=")
 tile_set = SubResource("TileSet_b0qdw")
 
-[node name="CheckPointHelper" parent="." unique_id=532586656 instance=ExtResource("3_dtcmn")]
-visible = false
+[node name="CheckPointHelper" parent="." unique_id=532586656 instance=ExtResource("4_qwa4o")]
 position = Vector2(363, 130)
 
 [node name="Marker2D" type="Marker2D" parent="CheckPointHelper/CheckPoint Marker" parent_id_path=PackedInt32Array(532586656, 741683844) index="0" unique_id=2139321650]
 position = Vector2(19, 79)
+
+[node name="Camera" type="Camera2D" parent="." unique_id=1458779467]
+position = Vector2(347, 182)
+zoom = Vector2(0.8, 0.8)
 
 [editable path="CheckPointHelper"]

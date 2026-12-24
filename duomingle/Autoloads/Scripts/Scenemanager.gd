@@ -9,6 +9,7 @@ var levelDict = {
 	"TestMap": "uid://b1lyeg2nv5f15",
 	"Level1": "uid://c8vk2k046lbmy",
 	"DefaultUi": "uid://c8gsps82oym5m",
+	"PlayerSelectionLevel": "uid://cw52j2tumjfha",
 }
 
 var uiDict = { }

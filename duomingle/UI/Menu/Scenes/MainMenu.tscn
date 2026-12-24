@@ -63,4 +63,5 @@ text = "Quit
 "
 
 [connection signal="pressed" from="PanelContainer/HBoxContainer/VBoxContainer/Play" to="." method="playButtonPressed"]
+[connection signal="pressed" from="PanelContainer/HBoxContainer/VBoxContainer/Options" to="." method="playerButtonPressed"]
 [connection signal="pressed" from="PanelContainer/HBoxContainer/VBoxContainer/Quit" to="." method="quitButtonPressed"]
