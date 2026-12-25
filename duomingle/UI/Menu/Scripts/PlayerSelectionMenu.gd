@@ -2,7 +2,7 @@ class_name PlayerSelectionMenu
 extends Control
 
 #Later -- I may come back and add a back button to restore a selection, maybe!
-#Next -- Decided wheter or not I am making a num cursor or num button.
+#Later -- Decide wheter or not I am making a num cursor or num button.
 #Burning -- I need to find a better way of shawing which player turn it is, Maybe by the cursor method.
 
 @export var playerPanel: PackedScene
@@ -45,7 +45,7 @@ func confirmButtonPressed():
 	if readyToSpawn:
 		var oldPlayerName = Gamemanager.playerHelper.getPlayerName(currentId)
 		Gamemanager.playerHelper.removePlayerChild(oldPlayerName, currentId)
-		Gamemanager.playerHelper.addPlayerChild(tempPlayerData.playerScene, currentId)
+		Gamemanager.playerHelper.addPlayerChild(tempPlayerData.scene, currentId)
 	
 	if currentId == 1:
 		currentId = 2

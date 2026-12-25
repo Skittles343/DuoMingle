@@ -12,7 +12,7 @@ func _ready() -> void:
 func receiveData(dataRes: PlayerSelectionData):
 	selectionRes = dataRes
 	nameLabel.text = selectionRes.name
-	photoTexture.texture = selectionRes.playerImage
+	photoTexture.texture = selectionRes.image
 
 func removeData():
 	selectionRes = null

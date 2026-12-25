@@ -8,6 +8,6 @@
 script = ExtResource("1_8arwc")
 nameId = &"baldio"
 name = "Baldio"
-playerImage = ExtResource("1_56mk4")
-playerScene = ExtResource("2_njtmm")
+image = ExtResource("1_56mk4")
+scene = ExtResource("2_njtmm")
 metadata/_custom_type_script = "uid://cutyyfuhy7y4y"

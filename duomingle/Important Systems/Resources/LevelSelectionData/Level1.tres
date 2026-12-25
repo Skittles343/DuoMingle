@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="LevelSelectionData" format=3 uid="uid://urmqbcguvafj"]
+
+[ext_resource type="Script" uid="uid://beimtqx468vip" path="res://Important Systems/Resources/Scripts/LevelSelectionData.gd" id="1_2xkcg"]
+[ext_resource type="PackedScene" uid="uid://c8vk2k046lbmy" path="res://Levels/Scenes/Level 1.tscn" id="1_764qs"]
+
+[resource]
+script = ExtResource("1_2xkcg")
+orderIndex = 1
+nameId = &"level1"
+name = "Level1"
+scene = ExtResource("1_764qs")
+metadata/_custom_type_script = "uid://beimtqx468vip"
