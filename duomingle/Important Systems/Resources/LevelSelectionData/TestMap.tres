@@ -1,11 +1,13 @@
 [gd_resource type="Resource" script_class="LevelSelectionData" format=3 uid="uid://d0pfm8wcf3syq"]
 
 [ext_resource type="PackedScene" uid="uid://b1lyeg2nv5f15" path="res://Test/Scenes/TestMap.tscn" id="1_kibn8"]
+[ext_resource type="Texture2D" uid="uid://cjbhinmo0og5b" path="res://Assets/Art/Selection Art/TestLevelArt(Duomingle).png" id="1_lihoj"]
 [ext_resource type="Script" uid="uid://beimtqx468vip" path="res://Important Systems/Resources/Scripts/LevelSelectionData.gd" id="1_x1kdb"]
 
 [resource]
 script = ExtResource("1_x1kdb")
 nameId = &"testy"
 name = "Testy"
+image = ExtResource("1_lihoj")
 scene = ExtResource("1_kibn8")
 metadata/_custom_type_script = "uid://beimtqx468vip"

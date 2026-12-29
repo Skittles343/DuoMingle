@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://dts8gdpxqvd53"]
+
+[ext_resource type="Texture2D" uid="uid://81co3sm04uxa" path="res://Assets/Art/Players/WitchHaCt.png" id="1_hwfyi"]
+[ext_resource type="Theme" uid="uid://jpyipu5ci8t1" path="res://UI/Theme/Sweet.tres" id="1_ofo6l"]
+[ext_resource type="Script" uid="uid://cpmqjijbpcd3l" path="res://UI/Panels/Scripts/LevelSelectionPanel.gd" id="2_fu5el"]
+
+[node name="LevelSelectionPanel" type="PanelContainer" unique_id=1182233153 node_paths=PackedStringArray("nameLabel", "photoTexture")]
+custom_minimum_size = Vector2(96, 96)
+theme = ExtResource("1_ofo6l")
+script = ExtResource("2_fu5el")
+nameLabel = NodePath("MarginContainer/Name")
+photoTexture = NodePath("TextureRect")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=95083624]
+layout_mode = 2
+texture = ExtResource("1_hwfyi")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=337688868]
+custom_minimum_size = Vector2(0.22, -195.255)
+layout_mode = 2
+size_flags_vertical = 8
+
+[node name="Name" type="Label" parent="MarginContainer" unique_id=211704487]
+layout_mode = 2
+theme_override_font_sizes/font_size = 30
+text = "Testy"
+horizontal_alignment = 1

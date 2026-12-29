@@ -1,0 +1,56 @@
+[gd_scene format=3 uid="uid://b8vqaylvbtxyo"]
+
+[ext_resource type="Theme" uid="uid://jpyipu5ci8t1" path="res://UI/Theme/Sweet.tres" id="1_pokxt"]
+[ext_resource type="PackedScene" uid="uid://dts8gdpxqvd53" path="res://UI/Panels/Scene/LevelSelectionPanel.tscn" id="2_xkl3r"]
+
+[node name="LevelSelectionMenu" type="Control" unique_id=222763785]
+custom_minimum_size = Vector2(640, 360)
+layout_mode = 3
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1_pokxt")
+
+[node name="Container" type="PanelContainer" parent="." unique_id=2085803877]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VContainer" type="VBoxContainer" parent="Container" unique_id=31787862]
+layout_mode = 2
+
+[node name="Title" type="Label" parent="Container/VContainer" unique_id=142496259]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_font_sizes/font_size = 60
+text = "Levels"
+horizontal_alignment = 1
+
+[node name="ScrollContainer" type="ScrollContainer" parent="Container/VContainer" unique_id=2145969970]
+custom_minimum_size = Vector2(610, 192)
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="GridContainer" type="GridContainer" parent="Container/VContainer/ScrollContainer" unique_id=434697392]
+custom_minimum_size = Vector2(610, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_constants/h_separation = 25
+theme_override_constants/v_separation = 25
+columns = 5
+
+[node name="LevelSelectionPanel" parent="Container/VContainer/ScrollContainer/GridContainer" unique_id=1182233153 instance=ExtResource("2_xkl3r")]
+layout_mode = 2
+
+[node name="LevelSelectionPanel2" parent="Container/VContainer/ScrollContainer/GridContainer" unique_id=324999206 instance=ExtResource("2_xkl3r")]
+layout_mode = 2
+
+[node name="LevelSelectionPanel3" parent="Container/VContainer/ScrollContainer/GridContainer" unique_id=1349608403 instance=ExtResource("2_xkl3r")]
+layout_mode = 2
