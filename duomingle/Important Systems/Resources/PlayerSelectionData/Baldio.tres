@@ -1,12 +1,12 @@
 [gd_resource type="Resource" script_class="PlayerSelectionData" format=3 uid="uid://cdlf1lcnsx6hd"]
 
 [ext_resource type="Script" uid="uid://cutyyfuhy7y4y" path="res://Important Systems/Resources/Scripts/PlayerSelectionData.gd" id="1_8arwc"]
-[ext_resource type="Texture2D" uid="uid://bidbsf7drmpkm" path="res://Assets/Art/Selection Art/PlayerSelectionTempArt(Duomingle).png" id="1_njtmm"]
+[ext_resource type="Texture2D" uid="uid://bidbsf7drmpkm" path="res://Assets/Art/Test Art/PlayerSelectionTempArt(Duomingle).png" id="1_njtmm"]
 [ext_resource type="PackedScene" uid="uid://c81x2esc5p8ms" path="res://Players/Player Scenes/Baldie.tscn" id="2_njtmm"]
 
 [resource]
 script = ExtResource("1_8arwc")
-nameId = &"baldio"
+nameId = "badio"
 name = "Baldio"
 image = ExtResource("1_njtmm")
 scene = ExtResource("2_njtmm")

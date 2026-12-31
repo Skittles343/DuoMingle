@@ -14,3 +14,5 @@ signal ShowUi(Name: String)
 #For PlayerSelectionPanel and PlayerSelectionMenu
 signal PlayerPanelPressed(playerName: String)
 signal stillWait(wait: bool, correctRes: PlayerSelectionData)
+#For LevelSelectionPanel and LevelSelectionMenu
+signal LevelPanelPressed(selectionRes: LevelSelectionData)

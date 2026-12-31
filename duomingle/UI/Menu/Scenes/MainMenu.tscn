@@ -42,17 +42,17 @@ custom_minimum_size = Vector2(225, 120)
 layout_mode = 2
 theme_override_constants/separation = 32
 
-[node name="Play" type="Button" parent="PanelContainer/HBoxContainer/VBoxContainer" unique_id=857546866]
-custom_minimum_size = Vector2(52, 48)
-layout_mode = 2
-theme_override_font_sizes/font_size = 35
-text = "Play"
-
 [node name="Level" type="Button" parent="PanelContainer/HBoxContainer/VBoxContainer" unique_id=1159889898]
 custom_minimum_size = Vector2(52, 48)
 layout_mode = 2
 theme_override_font_sizes/font_size = 35
 text = "Levels"
+
+[node name="Play" type="Button" parent="PanelContainer/HBoxContainer/VBoxContainer" unique_id=857546866]
+custom_minimum_size = Vector2(52, 48)
+layout_mode = 2
+theme_override_font_sizes/font_size = 35
+text = "Players"
 
 [node name="Options" type="Button" parent="PanelContainer/HBoxContainer/VBoxContainer" unique_id=1601767471]
 custom_minimum_size = Vector2(52, 48)
@@ -68,7 +68,6 @@ theme_override_font_sizes/font_size = 35
 text = "Quit
 "
 
-[connection signal="pressed" from="PanelContainer/HBoxContainer/VBoxContainer/Play" to="." method="playButtonPressed"]
 [connection signal="pressed" from="PanelContainer/HBoxContainer/VBoxContainer/Level" to="." method="levelButtonPressed"]
-[connection signal="pressed" from="PanelContainer/HBoxContainer/VBoxContainer/Options" to="." method="playerButtonPressed"]
+[connection signal="pressed" from="PanelContainer/HBoxContainer/VBoxContainer/Play" to="." method="playButtonPressed"]
 [connection signal="pressed" from="PanelContainer/HBoxContainer/VBoxContainer/Quit" to="." method="quitButtonPressed"]

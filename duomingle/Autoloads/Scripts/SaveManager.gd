@@ -23,8 +23,6 @@ func loadLevelData(Name: String):
 	var dictResource: Dictionary = {}
 	var loadedResource: LevelData = ResourceLoader.load(Gamemanager.playerHelper.filePath + Name + ".tres")
 	dictResource["CheckpointId"] = loadedResource.currentCheckPoint
-	print(dictResource)
-	#Print -- Here
 	return dictResource
 
 func deleteLevelData(Name: String = ""):

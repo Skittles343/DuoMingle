@@ -3,7 +3,7 @@ extends Control
 
 #Later -- I may come back and add a back button to restore a selection, maybe!
 #Later -- Decide wheter or not I am making a num cursor or num button.
-#Burning -- I need to find a better way of shawing which player turn it is, Maybe by the cursor method.
+#Burning -- I need to find a better way of showing which player turn it is, Maybe by the cursor method.
 
 @export var playerPanel: PackedScene
 @export var gridContainer: GridContainer
@@ -29,11 +29,20 @@ func inistiatePanel():
 	spawnPanel()
 
 func spawnPanel():
+	var playerSelectRes: Array[PlayerSelectionData] = []
+	
 	for playerRes in DirAccess.get_files_at(filePath):
+		var loadedPlayerRes = ResourceLoader.load(filePath + playerRes)
+		playerSelectRes.append(loadedPlayerRes)
+	
+	playerSelectRes.sort_custom(func(a, b): 
+		return a.nameId < b.nameId)
+	
+	for playerRes in playerSelectRes:
 		var instantiatedPanel = playerPanel.instantiate()
 		gridContainer.add_child(instantiatedPanel)
-		var loadedPlayerRes = ResourceLoader.load(filePath + playerRes)
-		instantiatedPanel.receiveData(loadedPlayerRes)
+		instantiatedPanel.receiveData(playerRes)
+
 
 func spawnPlayer(playerData: PlayerSelectionData):
 	readyToSpawn = true

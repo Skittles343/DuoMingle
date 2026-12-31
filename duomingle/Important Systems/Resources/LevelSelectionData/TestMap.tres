@@ -6,7 +6,7 @@
 
 [resource]
 script = ExtResource("1_x1kdb")
-nameId = &"testy"
+sceneName = "TestMap"
 name = "Testy"
 image = ExtResource("1_lihoj")
 scene = ExtResource("1_kibn8")

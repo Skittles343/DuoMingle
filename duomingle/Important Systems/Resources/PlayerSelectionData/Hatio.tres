@@ -6,7 +6,7 @@
 
 [resource]
 script = ExtResource("1_s3wrj")
-nameId = &"hatio"
+nameId = "hatio"
 name = "Hatio"
 image = ExtResource("1_uvfgg")
 scene = ExtResource("2_tc6dk")
